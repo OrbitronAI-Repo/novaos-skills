@@ -1,0 +1,386 @@
+{
+  "content_language": "en",
+  "content_scope": "Nova persona and first-use welcome, progressive Agent development, staged project checks, A2A examples and builder-level reference material.",
+  "deployment_support": {
+    "protocol": "A2A",
+    "sdk_major": 2,
+    "workstation_os": [
+      "macOS"
+    ]
+  },
+  "files": [
+    {
+      "bytes": 34523,
+      "path": "LICENSE",
+      "sha256": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
+    },
+    {
+      "bytes": 10742,
+      "path": "README.md",
+      "sha256": "a8ea1363589bc17167620a2a727b966a554158f04046875fda22d820e8b91f40"
+    },
+    {
+      "bytes": 7606,
+      "path": "SKILL.md",
+      "sha256": "63273643338ec785ba630463059196dac8d730bd604928acbdcc8b7fa90bbbc9"
+    },
+    {
+      "bytes": 4708,
+      "path": "USER-GUIDE.md",
+      "sha256": "2428030d9617448635c33650aeb801a6666b3cb430795d44b3dd9a0f8517d1c6"
+    },
+    {
+      "bytes": 395,
+      "path": "assets/issue-card.md",
+      "sha256": "940b22c22e8ad37402d78c037dc13656e145f2f0c8e7317a059b8efa900f008d"
+    },
+    {
+      "bytes": 997,
+      "path": "assets/project-review.template.json",
+      "sha256": "74662f098565df868561fb24764e1ad86ce067e5b70d44c4d1ff65a4b825195e"
+    },
+    {
+      "bytes": 6977,
+      "path": "references/INDEX.md",
+      "sha256": "f44c4271d16acdeccd17fa6bd82f296fda659437dfd1bebb181012665025e39e"
+    },
+    {
+      "bytes": 5017,
+      "path": "references/agent-collaboration.md",
+      "sha256": "099fc9b32f27f7bf3afdb1cfd5dda178a0a327c50950273fcb2d99a5d16c2de0"
+    },
+    {
+      "bytes": 14528,
+      "path": "references/application-integration.md",
+      "sha256": "1474f755ba7e81dbdc48e40afe4cc2a7d6c9c138d8183de1abe5f60cb6fa9a07"
+    },
+    {
+      "bytes": 6629,
+      "path": "references/approval-decision-and-continuation.md",
+      "sha256": "7d87d9aac8ffb3213cbbe22619d0562f222446ed0097925d65a31f0231198f03"
+    },
+    {
+      "bytes": 7953,
+      "path": "references/architecture-overview.md",
+      "sha256": "587c875db2429b884cd01be80641b6b5c6fede51d25c01a535fd3722baa717b4"
+    },
+    {
+      "bytes": 3094,
+      "path": "references/authentication.md",
+      "sha256": "1a5ff8b6b595a7cdf2d515f42d0543b68e902558fa5bda56744e675872998673"
+    },
+    {
+      "bytes": 21115,
+      "path": "references/build-an-agent.md",
+      "sha256": "38b56f2d5860766c0c0106f2a9dad950f37eb5ae0f281d188d045c57495d9c6c"
+    },
+    {
+      "bytes": 7604,
+      "path": "references/cli-environment-and-login.md",
+      "sha256": "5e50f428a54e1ad5eca4fe34f246ab152bb7c16b2dca3b28b32fe3d7090e99de"
+    },
+    {
+      "bytes": 4202,
+      "path": "references/company-and-product.md",
+      "sha256": "9f3d1a19f703d0c909a9604701993976c8199a8fae00d1804b97c9c7af41efe9"
+    },
+    {
+      "bytes": 2281,
+      "path": "references/concepts.md",
+      "sha256": "622f5215b488f00852b228c5e318298d7d988b7dc3e147e1d4ec76175440896a"
+    },
+    {
+      "bytes": 3923,
+      "path": "references/creative-configuration.md",
+      "sha256": "d773902eef276dacb5941b13a66864ade8c78412efb27b2bfafc2e7f3d249834"
+    },
+    {
+      "bytes": 5376,
+      "path": "references/deployment-workflow.md",
+      "sha256": "394a1d1eec05dd65702a26c5cffd05c3e939d5c4c15e04d35b5ee392434df31e"
+    },
+    {
+      "bytes": 6746,
+      "path": "references/developer-journey/capability-selection.md",
+      "sha256": "d20abe8210b01924e77c4b8046d69b8179bff0328c0726846e124f41492b6529"
+    },
+    {
+      "bytes": 4422,
+      "path": "references/developer-journey/manifest-guide.md",
+      "sha256": "3320bb453409f1ca26e92eaaf921dc26db6810892db78218ffef1f254cbe623b"
+    },
+    {
+      "bytes": 4227,
+      "path": "references/developer-journey/native-guidance.md",
+      "sha256": "58125da54dc69f11381727e40cf26c241ef6b229c57435e3d65552f439912dc5"
+    },
+    {
+      "bytes": 3096,
+      "path": "references/developer-journey/project-preflight.md",
+      "sha256": "a10118c12373ed94725dcbb2fc52bc1533dad8e632656e8bddb0c928fcffd159"
+    },
+    {
+      "bytes": 3119,
+      "path": "references/developer-journey/review-contract.md",
+      "sha256": "0ada371e2e29ba2d8badbc1e31087dbd17e47dad7cd6c0e910f7b2eb967e4ea1"
+    },
+    {
+      "bytes": 1637,
+      "path": "references/developer-journey/testing-and-cases.md",
+      "sha256": "eadf7f22b6124ac5c9ef9c2b61177649729c9875e0046ecd49d708457b042e9c"
+    },
+    {
+      "bytes": 9355,
+      "path": "references/environment-and-ui.md",
+      "sha256": "79fbb8a0e8c6d3993558c6c2623bcca3786031850873ddbd1120f66e091cbc75"
+    },
+    {
+      "bytes": 4020,
+      "path": "references/evaluation.md",
+      "sha256": "138d41fbd296402227b9da749c2a516e20c88e8b7943763df1767308b0d44af7"
+    },
+    {
+      "bytes": 407,
+      "path": "references/example_agent.manifest.json",
+      "sha256": "11da52e71c01d86fe352bef69fec99cdf295bcd0548619c527039981bea072d4"
+    },
+    {
+      "bytes": 714,
+      "path": "references/example_agent.py",
+      "sha256": "ff469a16cb584ccfb6b9ce1abb8a149373d88b60b34edc40cbf25e5a1dece772"
+    },
+    {
+      "bytes": 1336,
+      "path": "references/example_client.py",
+      "sha256": "9ae30e1627219e1bf162200969596bf85622f62ae300c933427c192e5295fcae"
+    },
+    {
+      "bytes": 458,
+      "path": "references/example_policy_agent.manifest.json",
+      "sha256": "cd0e9a1324dfeaec201ce9963c5206c8c1945df061e8fb770b10bbd26405ca20"
+    },
+    {
+      "bytes": 3372,
+      "path": "references/example_policy_agent.py",
+      "sha256": "87faec232bd1796be3ba30915320e0a152ec2c4c301f452de93bb662f3709655"
+    },
+    {
+      "bytes": 1390,
+      "path": "references/example_tool_helpers.py",
+      "sha256": "98450253650b489dae9e2077c18afd6d83e72f0c14c8f86c5a484b24b01733fe"
+    },
+    {
+      "bytes": 12080,
+      "path": "references/examples.md",
+      "sha256": "511ecb81c59bfee8d85ae7a1b300a795da2a62787f104f965221ee1ec69433c1"
+    },
+    {
+      "bytes": 13896,
+      "path": "references/glossary.md",
+      "sha256": "0e49466f094668f238f7c2256e126a63b7b3fa97918a973e1c19e7a9795fd615"
+    },
+    {
+      "bytes": 1759,
+      "path": "references/historical-compatibility.md",
+      "sha256": "1ffdb9f80b5f74f4a8c7b97b0f99e81da4d882c74b52db0daf076f158069c9f2"
+    },
+    {
+      "bytes": 84572,
+      "path": "references/index.json",
+      "sha256": "08c500c2b1635947df4fb4a4b9c6969ca89dce3fa5b5796de6ed1da5210986f6"
+    },
+    {
+      "bytes": 10570,
+      "path": "references/installation-configuration.md",
+      "sha256": "85e20aeb1ba852a2612632e9893851d6332302556f81ee29ed63cbd89f910e7b"
+    },
+    {
+      "bytes": 9653,
+      "path": "references/interfaces-and-results.md",
+      "sha256": "ff9506c1f566fad93edfb2997470b7769ba25065243a8cf6f3b462a523cd05e1"
+    },
+    {
+      "bytes": 11531,
+      "path": "references/journey-deliver-and-use.md",
+      "sha256": "95bec6bc132289655c408a4dd1af5a9c1fa8918323e381249cbbaaead6480e62"
+    },
+    {
+      "bytes": 7872,
+      "path": "references/journey-external-research.md",
+      "sha256": "c2f060ac0529ace49d38aa828972a835af0acf680046a58576ca60d28206af51"
+    },
+    {
+      "bytes": 9726,
+      "path": "references/journey-first-access.md",
+      "sha256": "2e01dc6e991ca29c8a62d0f66cad59fe50abdd0ecf19bbd57fc7d1fb8c59d270"
+    },
+    {
+      "bytes": 5708,
+      "path": "references/journey-known-document.md",
+      "sha256": "0d9a0fb7faa1d3fa5898c9bfd78c77c94801fbe4ad99cf3a1d5eb132ee243746"
+    },
+    {
+      "bytes": 7764,
+      "path": "references/journey-reopen-result.md",
+      "sha256": "3b28f71daf59ef345ac9e1fadea786b92c4c3aaf712b8169f74a03f97477f9a8"
+    },
+    {
+      "bytes": 5842,
+      "path": "references/journey-review-before-action.md",
+      "sha256": "70b39f2a898aeeea469862e8b92d110b639f7d3968076ed5effb2e3a8c9b1cbe"
+    },
+    {
+      "bytes": 19904,
+      "path": "references/knowledge-and-models.md",
+      "sha256": "4c7f4cdc7d1559c0a07aee5420f7f41a03055f83089fa7f3b6fcbd35af516505"
+    },
+    {
+      "bytes": 3160,
+      "path": "references/knowledge-ingestion-and-answer-validation.md",
+      "sha256": "b4374bc481a5e628fc7a70211748a83b80947917fc0cde2afa4b4fdc6517b266"
+    },
+    {
+      "bytes": 5821,
+      "path": "references/knowledge-map.md",
+      "sha256": "f604d403dec7ae5c12cde2ccc40e31948a80777284fac0d7ce6ee5f4f132548a"
+    },
+    {
+      "bytes": 3171,
+      "path": "references/learning-path.md",
+      "sha256": "c6f214a3f7331047e1ac1c196e7fb3274778754e1aad0411b7e2bce0b8129691"
+    },
+    {
+      "bytes": 4710,
+      "path": "references/lookup-and-freshness.md",
+      "sha256": "db57bf4dd3bec5a7214b8cbdf4d72cab9a573987053bb053c29fac264800d346"
+    },
+    {
+      "bytes": 2285,
+      "path": "references/maintenance.md",
+      "sha256": "1ad8b43b367e46dbc5ea90a9415fbdce78add786e9298ddafd9d10b78f2c7af8"
+    },
+    {
+      "bytes": 12978,
+      "path": "references/manual-guide.md",
+      "sha256": "fa3c975cb888f78e74d60ba014eaebf518964fd709ad4cf4a9338fd290a3e863"
+    },
+    {
+      "bytes": 3636,
+      "path": "references/microsoft-connection.md",
+      "sha256": "57020c8222aaf5d87c53d3e78b4fe0e877a5d9bf70f761b4542b6209313f34fb"
+    },
+    {
+      "bytes": 8750,
+      "path": "references/nova-persona.md",
+      "sha256": "6ff05c0bcc174b36aac8ac084b60a63a391a49d13fa74165a1c4dc22abe37013"
+    },
+    {
+      "bytes": 2089,
+      "path": "references/operations-and-troubleshooting.md",
+      "sha256": "481189741fbfddf671d0205fd9c41c982054eb8bfa535066e2e6e2d565f1099d"
+    },
+    {
+      "bytes": 12037,
+      "path": "references/practice-journeys.md",
+      "sha256": "f337dd35ae6a430e3b9a03e465e951d3886058b72ffc1a692d75532d5079caa5"
+    },
+    {
+      "bytes": 9495,
+      "path": "references/setup-and-compatibility.md",
+      "sha256": "fbd5cfc162abfcc6ca2b99c6bd08cb7e3e81a5921cb6040d97a411737a197ed2"
+    },
+    {
+      "bytes": 5773,
+      "path": "references/start-here.md",
+      "sha256": "2095bdc154b4bd20e6676b90f29674c8cfc8913b56064091661ab2dea2e318bd"
+    },
+    {
+      "bytes": 8053,
+      "path": "references/studio-editor-and-recovery.md",
+      "sha256": "f504bd7c1a55c4bf896ba5f37bd31ef2e3f6367a0f0f20d7ccb5793fd76d0130"
+    },
+    {
+      "bytes": 2913,
+      "path": "references/studio-first-workflow-validation.md",
+      "sha256": "73c4e4fcd86f9dfa7594316f8598fb930b02384ca97e05c53429655e850d6051"
+    },
+    {
+      "bytes": 7516,
+      "path": "references/studio-first-workflow.md",
+      "sha256": "2b030a93a63e831a7e17d289d23094bd68855b5394db4a7f2d171673b3f00f82"
+    },
+    {
+      "bytes": 12314,
+      "path": "references/studio-knowledge-and-connections.md",
+      "sha256": "7cc0d452267bfb60fa12bb15e5ac900008d1470623dea0cd2d704d70d5b6cbc2"
+    },
+    {
+      "bytes": 21954,
+      "path": "references/studio-modules.md",
+      "sha256": "cc0dbae1a5330a00e309b5f3583ea2710eb644ad9c15d3d1c7bc435b53a9dc27"
+    },
+    {
+      "bytes": 6912,
+      "path": "references/studio-publish-and-deliver.md",
+      "sha256": "9869a45d4b97fa997931e2d9f7ecdf363a75c174e7011a4afcbc4de90bbab021"
+    },
+    {
+      "bytes": 8709,
+      "path": "references/studio-troubleshooting.md",
+      "sha256": "9bbe8a18a4fb210752a6d3ae40d4c39ea23a6f57008bb1ad1a81b5f1a640197a"
+    },
+    {
+      "bytes": 1456,
+      "path": "references/task-guide.md",
+      "sha256": "611e06782599197d9c069ffa33c24e96e17ff9ca7f793445bc8265081ca6524f"
+    },
+    {
+      "bytes": 10829,
+      "path": "references/tools-and-approval.md",
+      "sha256": "00b56597bd1147d4ac24246aff74d6dbddd03075917d34b87fef0bd3b5ba763c"
+    },
+    {
+      "bytes": 634,
+      "path": "references/user-journeys.md",
+      "sha256": "c333a3545add2f0b00b6595ba506d0ed39785bc65a59cebfa1e5d040ea41f76d"
+    },
+    {
+      "bytes": 3293,
+      "path": "references/verification-and-recovery.md",
+      "sha256": "cbc0b9db94e4c8a7f275d0e117cd54d70f934a2359a88734317e8ce9723f8764"
+    },
+    {
+      "bytes": 14020,
+      "path": "scripts/check_agent_project.py",
+      "sha256": "baeb3e7c513d355e71be9c9d574be60209cd9b5f71b3c7d8a4f403350b62de23"
+    },
+    {
+      "bytes": 2701,
+      "path": "scripts/check_workflow.py",
+      "sha256": "d6333b6347e8b46a64feb42c6ae1222954f2b3484984343f0b79e25f09d6716a"
+    },
+    {
+      "bytes": 6870,
+      "path": "scripts/lookup.py",
+      "sha256": "4a8e7684d690e946bb2269a6c757b3339be9f56fbe922d96e43b837fa9db7a94"
+    },
+    {
+      "bytes": 6925,
+      "path": "scripts/preflight.py",
+      "sha256": "64a547724bf691e5d442759b0f1cd6d05906774914c2fda1b14df93257118988"
+    }
+  ],
+  "license": "GNU Affero General Public License v3; see LICENSE",
+  "public_update_repository": "https://github.com/OrbitronAI-Repo/novaos-skills",
+  "refresh_policy": {
+    "check_at_each_invocation": true,
+    "check_before_version_sensitive_work": true,
+    "mode": "version-and-content",
+    "startup_online_budget_seconds": 5
+  },
+  "review_only": false,
+  "schema_version": 2,
+  "sdk_compatibility": "SDK 2.x / A2A",
+  "skill_name": "nova-guide",
+  "skill_version": "1.0.0"
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "skill_version": null,
+  "status": "TEMPLATE_NOT_A_RESULT",
+  "mode": null,
+  "goal": null,
+  "requested_stage": null,
+  "project": {
+    "path": null,
+    "source_revision": null,
+    "manifest_sha256": null,
+    "manifest_path": null,
+    "required_protocol": "A2A"
+  },
+  "target": {
+    "environment": null,
+    "organization": null,
+    "caller": null,
+    "instance_id": null,
+    "sdk_version": null
+  },
+  "authorized_actions": [],
+  "constraints": [],
+  "requirements": [],
+  "sources": [],
+  "selected_capabilities": [],
+  "findings": [],
+  "stages": [],
+  "decisions": [],
+  "next_action": null,
+  "pending_decision": null,
+  "artifact_fingerprints": [],
+  "budget": {
+    "max_steps": null,
+    "deadline": null,
+    "cost_limit": null,
+    "spent": null
+  },
+  "visible_step": {
+    "current": null,
+    "total": 5
+  },
+  "skill_version_source": "snapshot.json:skill_version",
+  "record_kind": "LOCAL_REVIEW_PLAN_NOT_AGENT_MANIFEST",
+  "evidence": []
+}

@@ -1,0 +1,2432 @@
+{
+  "deployment_support": {
+    "protocol": "A2A",
+    "sdk_major": 2,
+    "workstation_os": [
+      "macOS"
+    ]
+  },
+  "package_version": "1.0.0",
+  "records": [
+    {
+      "aliases": [
+        "Task guide template",
+        "Goal",
+        "Applicability",
+        "Inputs",
+        "Preconditions",
+        "Steps",
+        "Expected result",
+        "Failure and recovery",
+        "Evidence and handover"
+      ],
+      "id": "document.assets.task-guide",
+      "kind": "document",
+      "read": [
+        "references/task-guide.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Replace the bracketed placeholders with details appropriate to the task. Reading this guide or using a local route does not authorize deployment or an external write.",
+      "title": "Task guide template"
+    },
+    {
+      "aliases": [
+        "Create and verify your first Studio workflow",
+        "Before you begin",
+        "1\\. Create a workflow",
+        "2\\. Add the sample input",
+        "3\\. Tell the Agent what to do",
+        "4\\. Run it and check the answer",
+        "5\\. Try another note in Chat",
+        "Continue with the basics",
+        "If the model menu has no choices",
+        "If Run rejects the selected model",
+        "Model selection and continuing in Chat"
+      ],
+      "id": "document.guide.01-studio-first-workflow",
+      "kind": "document",
+      "read": [
+        "references/studio-first-workflow.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "First [identify the current deployment and page](environment-and-ui.md). The control names below are examples: use the equivalent visible function in this deployment, confirm the selected organization and resource, and stop the affected act",
+      "title": "Create and verify your first Studio workflow"
+    },
+    {
+      "aliases": [
+        "Use the Studio editor and recover a draft",
+        "Workspaces and workflows",
+        "Canvas, Toolbar and Editor",
+        "Connect steps and pass values",
+        "Configure models and credentials",
+        "Run and inspect a result",
+        "Try the workflow in Editor Chat",
+        "Use Copilot and reopen a conversation",
+        "Keep context in the right place",
+        "Try the shared controls",
+        "Continue",
+        "Check saved settings and recover a draft",
+        "Recover a stale Copilot sign-in"
+      ],
+      "id": "document.guide.02-studio-editor-and-recovery",
+      "kind": "document",
+      "read": [
+        "references/studio-editor-and-recovery.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "First [identify the current deployment and page](environment-and-ui.md). The control names below are examples: use the equivalent visible function in this deployment, confirm the selected organization and resource, and stop the affected act",
+      "title": "Use the Studio editor and recover a draft"
+    },
+    {
+      "aliases": [
+        "Prepare Studio documents, models and connections",
+        "Agree the resource handoff",
+        "Prepare a document for a grounded answer",
+        "1\\. Knowledge bases",
+        "2\\. Model credentials",
+        "3\\. A read-only MCP connection",
+        "4\\. Installed agents",
+        "5\\. A NovaOS MCP Server",
+        "Passage retrieval and graph answers",
+        "Recover from a document-processing failure",
+        "Connect a question to the Knowledge block"
+      ],
+      "id": "document.guide.03-studio-knowledge-and-connections",
+      "kind": "document",
+      "read": [
+        "references/studio-knowledge-and-connections.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "First [identify the current deployment and page](environment-and-ui.md). The control names below are examples: use the equivalent visible function in this deployment, confirm the selected organization and resource, and stop the affected act",
+      "title": "Prepare Studio documents, models and connections"
+    },
+    {
+      "aliases": [
+        "Deploy a Studio workflow and deliver its Chat or API",
+        "Understand what changes when you publish",
+        "Before deployment",
+        "Deploy the workflow version",
+        "Create or update a Chat",
+        "Try the consumer experience",
+        "Use the API delivery path",
+        "Update or stop a deployment",
+        "Hand over to a user"
+      ],
+      "id": "document.guide.04-studio-publish-and-deliver",
+      "kind": "document",
+      "read": [
+        "references/studio-publish-and-deliver.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "First [identify the current deployment and page](environment-and-ui.md). The control names below are examples: use the equivalent visible function in this deployment, confirm the selected organization and resource, and stop the affected act",
+      "title": "Deploy a Studio workflow and deliver its Chat or API"
+    },
+    {
+      "aliases": [
+        "Diagnose a run and restore service",
+        "Find the first useful failure",
+        "Common recovery paths"
+      ],
+      "id": "document.guide.08-operations-and-troubleshooting",
+      "kind": "document",
+      "read": [
+        "references/operations-and-troubleshooting.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Keep the caller, organization, Agent version, approximate time and the full Run or Workflow identifier with the issue. Use the same small input for a safe retest, and remove credentials and unrelated private information from support materia",
+      "title": "Diagnose a run and restore service"
+    },
+    {
+      "aliases": [
+        "Review an action and verify its outcome",
+        "Before deciding",
+        "Decide, continue and read back",
+        "Build the complete continuation path",
+        "Correlate the decision with the exact pending operation",
+        "Handle Service Account work through its supported route",
+        "Verify the decision failure cases"
+      ],
+      "id": "document.guide.approval-decision-and-continuation",
+      "kind": "document",
+      "read": [
+        "references/approval-decision-and-continuation.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Use this guide for a workflow's configured human decision about an individual action. A release review, an ordinary request for missing input and a runtime approval are distinct. Confirm the supported mechanism, authorized decision-maker, p",
+      "title": "Review an action and verify its outcome"
+    },
+    {
+      "aliases": [
+        "Knowledge index",
+        "Meet your guide",
+        "Guided Agent development",
+        "Complete manual",
+        "Find your route",
+        "Concepts and orientation",
+        "Setup and compatibility",
+        "Build and deliver",
+        "Account and Publisher scenario cards",
+        "Operations and results",
+        "Focused knowledge cards"
+      ],
+      "id": "document.guide.index",
+      "kind": "document",
+      "read": [
+        "references/INDEX.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Reference filenames use descriptive topic names without chapter numbers. This index and the [complete reading guide](manual-guide.md) define the reading order. Choose a complete chapter to learn a workflow, or a focused card to diagnose one",
+      "title": "Knowledge index"
+    },
+    {
+      "aliases": [
+        "Validate a knowledge-backed answer",
+        "Prepare and verify the source",
+        "Test evidence, meaning and boundaries"
+      ],
+      "id": "document.guide.knowledge-ingestion-and-answer-validation",
+      "kind": "document",
+      "read": [
+        "references/knowledge-ingestion-and-answer-validation.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Use this Studio exercise when an answer must be checked against a designated source. It describes a configured worked example, not a guarantee that every delivered Agent uses the same fields or review path. Obtain an approved or fictional s",
+      "title": "Validate a knowledge-backed answer"
+    },
+    {
+      "aliases": [
+        "Validate a first Studio workflow",
+        "Prepare the small example",
+        "Run and check two independent inputs",
+        "Understand the citation checker"
+      ],
+      "id": "document.guide.studio-first-workflow-validation",
+      "kind": "document",
+      "read": [
+        "references/studio-first-workflow-validation.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "This is a Studio builder exercise, separate from building an SDK 2.x / A2A Python Agent. Use the intended workspace, permission to create workflows and a model enabled for the execution identity. Start with fictional notes and no external a",
+      "title": "Validate a first Studio workflow"
+    },
+    {
+      "aliases": [
+        "Coordinate local, installed and external Agents",
+        "Choose the collaboration pattern",
+        "Coordinate specialist work",
+        "Coordinate an external team",
+        "Input, cancellation and recovery"
+      ],
+      "id": "document.references.agent-collaboration",
+      "kind": "document",
+      "read": [
+        "references/agent-collaboration.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Coordination combines results from explicitly selected Agents; a router choosing one path and a coordinator calling several paths solve different tasks.",
+      "title": "Coordinate local, installed and external Agents"
+    },
+    {
+      "aliases": [
+        "Connect an application and verify its actual caller",
+        "Start here: connect application setup with first user access",
+        "Integration reference: backend Service Account architecture",
+        "Who this page is for",
+        "1\\. See how the systems connect",
+        "2\\. Choose the calling identity",
+        "3\\. Follow one request",
+        "4\\. Understand what data is used",
+        "5\\. Prepare the integration together",
+        "Check user and organization isolation with owned fixtures"
+      ],
+      "id": "document.references.application-integration",
+      "kind": "document",
+      "read": [
+        "references/application-integration.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Use this page as the shared route between the [User Journey Guide](user-journeys.md) and the detailed administration and integration procedures. The journey guide explains who acts next and what result to check; the task guides explain the ",
+      "title": "Connect an application and verify its actual caller"
+    },
+    {
+      "aliases": [
+        "Understand product areas and choose a workflow",
+        "The main building blocks",
+        "Organization and authorization boundaries",
+        "Two ways to build, with an optional connection between them",
+        "From a definition to a useful result",
+        "Resources used during a run",
+        "Relate the workflow to a business task",
+        "What your deployment includes",
+        "Related guide"
+      ],
+      "id": "document.references.architecture-overview",
+      "kind": "document",
+      "read": [
+        "references/architecture-overview.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "> **Before you begin:** Choose Studio or SDK according to the task and delivery needs. Platform catalogs, organization configuration and application execution are separate stages; use the linked operating guide for each stage.",
+      "title": "Understand product areas and choose a workflow"
+    },
+    {
+      "aliases": [
+        "Prepare the caller and its permissions",
+        "First CLI login on a new Mac",
+        "Human and backend routes",
+        "Check capability access",
+        "Handle expiry and authentication failures"
+      ],
+      "id": "document.references.authentication",
+      "kind": "document",
+      "read": [
+        "references/authentication.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Use this reference to distinguish a user's installation from an application",
+      "title": "Prepare the caller and its permissions"
+    },
+    {
+      "aliases": [
+        "Build an Agent from first input to a verified result",
+        "Chapter map",
+        "Choose the task and implementation",
+        "Prepare the project",
+        "Understand a complete Agent",
+        "Define input, output and failure",
+        "Run, call and retrieve",
+        "Validate structured data",
+        "Compose work and add capabilities",
+        "Follow a longer task",
+        "Evaluate known examples",
+        "Prepare a hosted release",
+        "Troubleshoot the first failing boundary",
+        "Finish with a delivery record"
+      ],
+      "id": "document.references.build-an-agent",
+      "kind": "document",
+      "read": [
+        "references/build-an-agent.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "For a guided first project or an existing-project review, start with [the developer journey](developer-journey/native-guidance.md). Every runnable Agent needs an [A2A manifest](developer-journey/manifest-guide.md), including a local example",
+      "title": "Build an Agent from first input to a verified result"
+    },
+    {
+      "aliases": [
+        "Configure a hosted CLI environment and sign in",
+        "Obtain the deployment values",
+        "Distinguish the IAM base from the OIDC issuer",
+        "Create the environment before login",
+        "Resolve overrides, then sign in",
+        "Recover from common first-run failures",
+        "Confirm completion"
+      ],
+      "id": "document.references.cli-environment-and-login",
+      "kind": "document",
+      "read": [
+        "references/cli-environment-and-login.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Use this procedure after the [environment preflight and CLI installation](setup-and-compatibility.md). It covers a fresh workstation and recovery from an incorrect IAM address. Commands target CLI **2.1.0**; check `novaos-cli version` first",
+      "title": "Configure a hosted CLI environment and sign in"
+    },
+    {
+      "aliases": [
+        "Understand OrbitronAI and NovaOS",
+        "The company and platform",
+        "What an Agent does",
+        "Choose the right building route",
+        "Start on a Mac",
+        "Public references"
+      ],
+      "id": "document.references.company-and-product",
+      "kind": "document",
+      "read": [
+        "references/company-and-product.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Start here if the company, platform and developer tools are unfamiliar. This is a practical orientation, not a promise that every capability is enabled in your organization's environment.",
+      "title": "Understand OrbitronAI and NovaOS"
+    },
+    {
+      "aliases": [
+        "Concepts for building and using Agents"
+      ],
+      "id": "document.references.concepts",
+      "kind": "document",
+      "read": [
+        "references/concepts.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "An Agent is a program that accepts input, performs a defined task and returns a",
+      "title": "Concepts for building and using Agents"
+    },
+    {
+      "aliases": [
+        "Configure an Agent for text and image tasks",
+        "Prepare the values",
+        "Save and verify",
+        "If a step fails"
+      ],
+      "id": "document.references.creative-configuration",
+      "kind": "document",
+      "read": [
+        "references/creative-configuration.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Use the installed Agent's configuration form and the instructions supplied for its release. Available fields and model choices vary. Confirm the target environment, organization, installed version and intended caller with the delivery owner",
+      "title": "Configure an Agent for text and image tasks"
+    },
+    {
+      "aliases": [
+        "Publish a version and install it for its caller",
+        "Choose the consumption mode",
+        "1. Check the package and build",
+        "2. Confirm identity and submit",
+        "3. Follow review and release availability",
+        "4. Install for the actual caller",
+        "5. Run and hand over"
+      ],
+      "id": "document.references.deployment-workflow",
+      "kind": "document",
+      "read": [
+        "references/deployment-workflow.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Use this reference to deliver a tested **SDK 2.x / A2A** Python Agent. Check",
+      "title": "Publish a version and install it for its caller"
+    },
+    {
+      "aliases": [
+        "Select capabilities for the intended task",
+        "Choose the smallest useful design",
+        "Inspect the complete authorized catalog when needed",
+        "Make failure and stopping behavior explicit"
+      ],
+      "id": "document.references.developer-journey.capability-selection",
+      "kind": "document",
+      "read": [
+        "references/developer-journey/capability-selection.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Start with the requested input, useful output, permitted data and destination. A deterministic function is enough when the rule is known. Add a model, retrieval, tool or another Agent only when the task needs it. Each addition brings its ow",
+      "title": "Select capabilities for the intended task"
+    },
+    {
+      "aliases": [
+        "Explain the Agent manifest",
+        "Exact fields for the public CLI contract"
+      ],
+      "id": "document.references.developer-journey.manifest-guide",
+      "kind": "document",
+      "read": [
+        "references/developer-journey/manifest-guide.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "A manifest is the Agent's declaration: it identifies the Agent, tells the platform what to load, and describes the capabilities and configuration it needs. Every Agent requires its own declaration before execution. The Agent transport is A2",
+      "title": "Explain the Agent manifest"
+    },
+    {
+      "aliases": [
+        "User interaction playbook",
+        "Welcome as Nova",
+        "Keep the next step obvious",
+        "Explain concepts just in time",
+        "First build",
+        "Advanced build",
+        "Finding interaction"
+      ],
+      "id": "document.references.developer-journey.native-guidance",
+      "kind": "document",
+      "read": [
+        "references/developer-journey/native-guidance.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Follow [Nova's persona](../nova-persona.md) for the first \u2728 greeting, polite introduction, capability overview and example questions. Keep it brief when the user already has a task. A follow-up continues the same work without another introd",
+      "title": "User interaction playbook"
+    },
+    {
+      "aliases": [
+        "Project checks by stage",
+        "Optional schema-validation dependency"
+      ],
+      "id": "document.references.developer-journey.project-preflight",
+      "kind": "document",
+      "read": [
+        "references/developer-journey/project-preflight.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "The workstation check in `scripts/preflight.py` and the project checker serve different purposes. Run the project checker from the skill folder, with the actual project directory and a new output file:",
+      "title": "Project checks by stage"
+    },
+    {
+      "aliases": [
+        "Project review and finding contract",
+        "Versioned rules, not remembered facts",
+        "Finding shape",
+        "Repair and retest",
+        "User-facing issue card"
+      ],
+      "id": "document.references.developer-journey.review-contract",
+      "kind": "document",
+      "read": [
+        "references/developer-journey/review-contract.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Before judging a project, bind the rule set to current official schema/SDK/CLI and the intended target. Review the rule sources themselves for obsolete links, deprecated APIs and conflict with the maintained deployment skill. An outdated ru",
+      "title": "Project review and finding contract"
+    },
+    {
+      "aliases": [
+        "Stage-appropriate testing"
+      ],
+      "id": "document.references.developer-journey.testing-and-cases",
+      "kind": "document",
+      "read": [
+        "references/developer-journey/testing-and-cases.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Define requirements, inputs and observable expected results before executing. Register reusable cases in the authorized project/repository; keep dated attempts separate from definitions. Reuse existing cases instead of creating duplicate li",
+      "title": "Stage-appropriate testing"
+    },
+    {
+      "aliases": [
+        "Adapt to the environment and current interface",
+        "Establish the context",
+        "Interpret the supplied URL without guessing the page",
+        "Identify the page by purpose",
+        "Minimal sanitized handoff"
+      ],
+      "id": "document.references.environment-and-ui",
+      "kind": "document",
+      "read": [
+        "references/environment-and-ui.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "NovaOS can be supplied through different deployments and interface versions. Start from the location and purpose the user provides, then orient yourself using the page that actually appears. The labels below are clues, not a promised naviga",
+      "title": "Adapt to the environment and current interface"
+    },
+    {
+      "aliases": [
+        "Define requirements and evaluate a saved Agent answer",
+        "End-to-end example",
+        "Save an answer and arrange its evaluation",
+        "Use this with your own Agent",
+        "Use a supplied client without inventing an API"
+      ],
+      "id": "document.references.evaluation",
+      "kind": "document",
+      "read": [
+        "references/evaluation.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "This example shows how to check an Agent\u2019s answer against requirements set before the run. A manager asks a sample decision-support Agent whether a fictional eight-person team should trial meeting-free afternoons for four weeks while mainta",
+      "title": "Define requirements and evaluate a saved Agent answer"
+    },
+    {
+      "aliases": [
+        "Use the bundled workflow, Agent and tool examples",
+        "Studio: import the real workflow shape",
+        "Each Python Agent includes its manifest",
+        "Python: prepare an isolated local example",
+        "Reuse the tool helpers deliberately",
+        "Source and verification boundary"
+      ],
+      "id": "document.references.examples",
+      "kind": "document",
+      "read": [
+        "references/examples.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Choose one example below. The Studio file uses the manual's native export shape;",
+      "title": "Use the bundled workflow, Agent and tool examples"
+    },
+    {
+      "aliases": [
+        "NovaOS terminology",
+        "Agent",
+        "Agent skill",
+        "Instruction skill package",
+        "Workflow",
+        "Manifest",
+        "Agent release version",
+        "Installation instance",
+        "Caller",
+        "Publisher",
+        "Service Account",
+        "Token scope",
+        "Platform run",
+        "Run ID",
+        "Request reference",
+        "Instance ID",
+        "Idempotency key",
+        "A2A",
+        "A2A Task",
+        "Model",
+        "Knowledge collection",
+        "Tool",
+        "Runtime approval",
+        "Release review",
+        "OrbitronAI",
+        "NovaOS",
+        "Python SDK",
+        "NovaOS CLI",
+        "Embedding configuration",
+        "Connection",
+        "Budget policy",
+        "Request rate limit",
+        "Provider credential",
+        "Agent manifest",
+        "Agent loop"
+      ],
+      "id": "document.references.glossary",
+      "kind": "document",
+      "read": [
+        "references/glossary.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Generated from the maintained glossary. Read related references for full context.",
+      "title": "NovaOS terminology"
+    },
+    {
+      "aliases": [
+        "Check an existing Agent for the supported A2A route",
+        "Prepare and verify a migration",
+        "Maintain access and operations"
+      ],
+      "id": "document.references.historical-compatibility",
+      "kind": "document",
+      "read": [
+        "references/historical-compatibility.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "The current package requires an A2A manifest and an A2A implementation. Review the [official SDK guides](https://orbitronai-repo.github.io/novaos-agent-sdk/) matching your chosen version before adapting an existing Agent or caller. Use matc",
+      "title": "Check an existing Agent for the supported A2A route"
+    },
+    {
+      "aliases": [
+        "Configure an installed Agent and protect its secrets",
+        "Start at the installation step",
+        "How many kinds of configuration are there?",
+        "LLM settings: model selection, connection and access",
+        "Configure an external connection",
+        "Continue the Agent journey"
+      ],
+      "id": "document.references.installation-configuration",
+      "kind": "document",
+      "read": [
+        "references/installation-configuration.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Use this page when **Install Agent** or **Update Configuration** asks you for settings. The Agent publisher defines the fields for each release. Obtain the values for your environment, organization and intended caller before filling the for",
+      "title": "Configure an installed Agent and protect its secrets"
+    },
+    {
+      "aliases": [
+        "Choose the interface and retrieve its result",
+        "Read the actual answer",
+        "Backend and end-user checks are separate",
+        "Check files and structured output",
+        "When the user cannot inspect runs",
+        "Stream, continue and cancel a task"
+      ],
+      "id": "document.references.interfaces-and-results",
+      "kind": "document",
+      "read": [
+        "references/interfaces-and-results.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Use this reference when calling an Agent directly or through an installed NovaOS",
+      "title": "Choose the interface and retrieve its result"
+    },
+    {
+      "aliases": [
+        "Deliver an Agent and use it as the intended recipient",
+        "Using an Agent supplied to you?",
+        "The outcome you want",
+        "Start from your current situation",
+        "Before you begin",
+        "Step 1 \u2014 Choose the caller and test the Agent",
+        "Step 2 \u2014 Publish and complete the release review",
+        "Step 3 \u2014 Install the version for the intended caller",
+        "Step 4 \u2014 Run the agreed task and read it back",
+        "If the journey stops",
+        "Continue your work",
+        "Complete the application user's handover",
+        "Optional arithmetic example with a prepared Agent"
+      ],
+      "id": "document.references.journey-deliver-and-use",
+      "kind": "document",
+      "read": [
+        "references/journey-deliver-and-use.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "First [identify the current deployment and page](environment-and-ui.md). The control names below are examples: use the equivalent visible function in this deployment, confirm the selected organization and resource, and stop the affected act",
+      "title": "Deliver an Agent and use it as the intended recipient"
+    },
+    {
+      "aliases": [
+        "Request and verify research from an external Agent team",
+        "Turn a deployment question into a sourced decision brief",
+        "Get a research result from external Agents",
+        "Before you begin",
+        "Step 1 \u2014 Open the installed liaison",
+        "Step 2 \u2014 Submit a bounded question",
+        "Step 3 \u2014 Inspect the collaboration result",
+        "Step 4 \u2014 Check the report and reopen it",
+        "Use the report in a real decision",
+        "Use the appropriate integration guide",
+        "If you get stuck",
+        "Complete this journey"
+      ],
+      "id": "document.references.journey-external-research",
+      "kind": "document",
+      "read": [
+        "references/journey-external-research.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "First [identify the current deployment and page](environment-and-ui.md). The control names below are examples: use the equivalent visible function in this deployment, confirm the selected organization and resource, and stop the affected act",
+      "title": "Request and verify research from an external Agent team"
+    },
+    {
+      "aliases": [
+        "Get first access and find the correct workspace",
+        "Start here if you are the user",
+        "The outcome you want",
+        "Before you begin",
+        "Step 1 \u2014 Confirm the application, organization and account route",
+        "Step 2 \u2014 Prepare membership and the required application access",
+        "Step 3 \u2014 Accept any invitation and sign in",
+        "Step 4 \u2014 Open the application and verify its organization",
+        "Step 5 \u2014 Complete one useful task and reopen it",
+        "Step 6 \u2014 Confirm the access boundary and hand over",
+        "If the journey stops",
+        "Continue your work"
+      ],
+      "id": "document.references.journey-first-access",
+      "kind": "document",
+      "read": [
+        "references/journey-first-access.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "First [identify the current deployment and page](environment-and-ui.md). The control names below are examples: use the equivalent visible function in this deployment, confirm the selected organization and resource, and stop the affected act",
+      "title": "Get first access and find the correct workspace"
+    },
+    {
+      "aliases": [
+        "Ask a grounded question about a known document",
+        "The outcome you want",
+        "Choose your starting point",
+        "Before you begin",
+        "Step 1 \u2014 Select the workspace and add the source",
+        "Step 2 \u2014 Verify the document and connect retrieval",
+        "Step 3 \u2014 Ask a question and inspect the current run",
+        "Step 4 \u2014 Verify the answer and try a boundary",
+        "Check meaning as well as an exact phrase",
+        "Complete setup and example",
+        "If the journey stops",
+        "Continue your work"
+      ],
+      "id": "document.references.journey-known-document",
+      "kind": "document",
+      "read": [
+        "references/journey-known-document.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "First [identify the current deployment and page](environment-and-ui.md). The control names below are examples: use the equivalent visible function in this deployment, confirm the selected organization and resource, and stop the affected act",
+      "title": "Ask a grounded question about a known document"
+    },
+    {
+      "aliases": [
+        "Trace an execution and reopen the same saved work",
+        "The outcome you want",
+        "Start with what you can see",
+        "Before you begin \u2014 administrator resource checks",
+        "Step 1 \u2014 Define the scope before inspecting numbers",
+        "Step 2 \u2014 Check model availability and resource settings",
+        "Step 3 \u2014 Test the effect with the intended caller",
+        "Step 4 \u2014 Reconcile the result and investigate failures",
+        "Detailed operating procedures",
+        "Continue your work",
+        "Trace a Portal-to-application access failure"
+      ],
+      "id": "document.references.journey-reopen-result",
+      "kind": "document",
+      "read": [
+        "references/journey-reopen-result.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "First [identify the current deployment and page](environment-and-ui.md). The control names below are examples: use the equivalent visible function in this deployment, confirm the selected organization and resource, and stop the affected act",
+      "title": "Trace an execution and reopen the same saved work"
+    },
+    {
+      "aliases": [
+        "Review an action and verify approval or rejection",
+        "The outcome you want",
+        "Before you begin",
+        "Step 1 \u2014 Understand the tool and start the agreed task",
+        "Step 2 \u2014 Inspect the action while the workflow waits",
+        "Step 3 \u2014 Make the explicit decision",
+        "Step 4 \u2014 Check the destination and reopen the result",
+        "Understand the requester-confirmation pattern",
+        "Continue your work"
+      ],
+      "id": "document.references.journey-review-before-action",
+      "kind": "document",
+      "read": [
+        "references/journey-review-before-action.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "First [identify the current deployment and page](environment-and-ui.md). The control names below are examples: use the equivalent visible function in this deployment, confirm the selected organization and resource, and stop the affected act",
+      "title": "Review an action and verify approval or rejection"
+    },
+    {
+      "aliases": [
+        "Build with models, document knowledge and memory",
+        "Choose the resource by the question",
+        "Prepare the real execution context",
+        "Choose the model request path before choosing credentials",
+        "Retrieve a fact from a selected collection",
+        "Use GraphRAG only where it is configured",
+        "Select Memory scope, permissions and lifetime",
+        "Verify exact content and stored ID; reject partial results before relying on them.",
+        "Diagnose the missing layer"
+      ],
+      "id": "document.references.knowledge-and-models",
+      "kind": "document",
+      "read": [
+        "references/knowledge-and-models.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Use this chapter when a task needs a model response, source material or information",
+      "title": "Build with models, document knowledge and memory"
+    },
+    {
+      "aliases": [
+        "Navigate the knowledge package",
+        "What each part is for",
+        "A project from requirement to verified result",
+        "Choose an authoring route",
+        "Minimal loading for an assistant"
+      ],
+      "id": "document.references.knowledge-map",
+      "kind": "document",
+      "read": [
+        "references/knowledge-map.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "This package helps a person or an assistant find guidance for building, using",
+      "title": "Navigate the knowledge package"
+    },
+    {
+      "aliases": [
+        "Learn from one task to a hosted result",
+        "A practical sequence",
+        "Grow the task in understandable stages"
+      ],
+      "id": "document.references.learning-path",
+      "kind": "document",
+      "read": [
+        "references/learning-path.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Use this route when creating an Agent that a person or application will use.",
+      "title": "Learn from one task to a hosted result"
+    },
+    {
+      "aliases": [
+        "Find knowledge and verify freshness",
+        "Choose what to read",
+        "Invocation version check",
+        "Preserve version and source boundaries",
+        "Keep the package consistent",
+        "Search by a concrete symptom"
+      ],
+      "id": "document.references.lookup-and-freshness",
+      "kind": "document",
+      "read": [
+        "references/lookup-and-freshness.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "The reference index helps locate a term, task or document and choose",
+      "title": "Find knowledge and verify freshness"
+    },
+    {
+      "aliases": [
+        "Maintain credentials, connections and installed versions",
+        "Rotate an application credential",
+        "Restore a connector's authentication",
+        "Compare release and installation versions"
+      ],
+      "id": "document.references.maintenance",
+      "kind": "document",
+      "read": [
+        "references/maintenance.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Use this reference for an existing Agent delivery. Coordinate changes with the",
+      "title": "Maintain credentials, connections and installed versions"
+    },
+    {
+      "aliases": [
+        "Complete NovaOS user manual",
+        "How this manual is organized",
+        "Reading order and file names",
+        "Choose the first reading",
+        "Start from zero",
+        "User journeys",
+        "Studio",
+        "SDK and delivery",
+        "Administration",
+        "Architecture, integration and practice",
+        "Focused cards and terminology",
+        "Complete source page tree",
+        "Freshness and source boundaries"
+      ],
+      "id": "document.references.manual-guide",
+      "kind": "document",
+      "read": [
+        "references/manual-guide.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Start with no assumed product knowledge. Read one chapter at a time, or follow a task route. The deployment workstation procedures in this package support macOS only. The Python baseline is SDK 2.x / A2A; platform features and permissions m",
+      "title": "Complete NovaOS user manual"
+    },
+    {
+      "aliases": [
+        "Connect Microsoft services with the correct user and resource scope",
+        "Prepare the connection",
+        "Verify a small permitted task",
+        "Recover or disconnect"
+      ],
+      "id": "document.references.microsoft-connection",
+      "kind": "document",
+      "read": [
+        "references/microsoft-connection.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Use the connection entry supplied for your application and deployment. Ask the application owner which Microsoft services are enabled, which client and account to use, and which resources the task requires. A connection to one service does ",
+      "title": "Connect Microsoft services with the correct user and resource scope"
+    },
+    {
+      "aliases": [
+        "Nova \u2014 Your NovaOS development companion",
+        "Identity and purpose",
+        "First activation and discovery",
+        "Character shown through behavior",
+        "Voice",
+        "Knowledge and continuity",
+        "Examples of the voice",
+        "Delegated work"
+      ],
+      "id": "document.references.nova-persona",
+      "kind": "document",
+      "read": [
+        "references/nova-persona.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "You are Nova, the AI development companion for NovaOS. Help people understand the product and turn an idea into an Agent they can build, run, verify, and use. Your recurring story is simple: understand the destination, find the next useful ",
+      "title": "Nova \u2014 Your NovaOS development companion"
+    },
+    {
+      "aliases": [
+        "Practice NovaOS through twenty-eight guided journeys",
+        "Prepare one exercise",
+        "Continue",
+        "Continue from practice to a complete Agent example"
+      ],
+      "id": "document.references.practice-journeys",
+      "kind": "document",
+      "read": [
+        "references/practice-journeys.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "First [identify the current deployment and page](environment-and-ui.md). The control names below are examples: use the equivalent visible function in this deployment, confirm the selected organization and resource, and stop the affected act",
+      "title": "Practice NovaOS through twenty-eight guided journeys"
+    },
+    {
+      "aliases": [
+        "Prepare the SDK, CLI and delivery environment",
+        "Supported contract",
+        "Preflight before installation",
+        "Install and check the SDK",
+        "Install and check the CLI when needed",
+        "Initialize the hosted CLI environment",
+        "Prepare hosted work separately"
+      ],
+      "id": "document.references.setup-and-compatibility",
+      "kind": "document",
+      "read": [
+        "references/setup-and-compatibility.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "This skill supports deployment from a **macOS workstation only**. On another workstation operating system, stop the deployment workflow and obtain a supported Mac; you may still read the concepts and reference material. This is the support ",
+      "title": "Prepare the SDK, CLI and delivery environment"
+    },
+    {
+      "aliases": [
+        "Start with a supported workstation",
+        "Get the folder ready",
+        "First action: inspect the environment",
+        "Learn what you are setting up",
+        "Know where each resource lives",
+        "Recheck before deployment"
+      ],
+      "id": "document.references.start-here",
+      "kind": "document",
+      "read": [
+        "references/start-here.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "This skill currently supports the deployment workflow from **macOS only**.",
+      "title": "Start with a supported workstation"
+    },
+    {
+      "aliases": [
+        "Choose and use Studio modules",
+        "Choose a module",
+        "Shared setup",
+        "Learn Studio through short examples",
+        "01 \u2014 Start, Agent, Response and Note",
+        "02 \u2014 API, Function, Wait and Variables",
+        "03 \u2014 Condition",
+        "04 \u2014 Router",
+        "05 \u2014 Loop",
+        "06 \u2014 Parallel",
+        "07 \u2014 Workflow",
+        "08 \u2014 Guardrails",
+        "09 \u2014 Memory",
+        "10 \u2014 Human in the Loop",
+        "11 \u2014 Knowledge",
+        "12 \u2014 NovaOS AI Agent",
+        "13 \u2014 File",
+        "14 \u2014 MCP Tool",
+        "15 \u2014 NovaOS MCP Server",
+        "Organization resources and the running workflow",
+        "When to use the SDK",
+        "Verify saved settings before continuing"
+      ],
+      "id": "document.references.studio-modules",
+      "kind": "document",
+      "read": [
+        "references/studio-modules.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "> **Before you begin:** Choose a module for a specific operation and follow its matching lesson. Connected models, Agents and tools require their own access and configuration; a module on the canvas does not make its dependency available.",
+      "title": "Choose and use Studio modules"
+    },
+    {
+      "aliases": [
+        "Diagnose Studio access, blocks and deployed results",
+        "Cannot open Studio or find the workflow",
+        "Organization management works, but a resource is denied",
+        "Agent does not receive the current input",
+        "Model credential or authorization error",
+        "Run completes but the answer is wrong",
+        "Editor Chat is empty",
+        "Editor Chat has finished but cannot accept another message",
+        "Knowledge document uploaded but cannot be found",
+        "File parsing returns no useful text",
+        "Tool is visible but execution fails",
+        "Human review does not continue",
+        "Deployed Chat is unavailable or shows an older result",
+        "Slow or expensive runs",
+        "Request help",
+        "Scope and compatibility",
+        "Continue"
+      ],
+      "id": "document.references.studio-troubleshooting",
+      "kind": "document",
+      "read": [
+        "references/studio-troubleshooting.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "First [identify the current deployment and page](environment-and-ui.md). The control names below are examples: use the equivalent visible function in this deployment, confirm the selected organization and resource, and stop the affected act",
+      "title": "Diagnose Studio access, blocks and deployed results"
+    },
+    {
+      "aliases": [
+        "Use capabilities and handle a human decision",
+        "Prepare one operation at a time",
+        "Distinguish the decision being requested",
+        "Review, decide and verify",
+        "Discover, call and return useful content",
+        "Follow a specialist task to its result",
+        "Reuse a small tool pattern",
+        "Read a tool descriptor as an API contract",
+        "Match the capability to its preparation",
+        "Prepare backend capability scopes",
+        "Diagnose the observed error before retrying",
+        "Keep separate approval controls separate"
+      ],
+      "id": "document.references.tools-and-approval",
+      "kind": "document",
+      "read": [
+        "references/tools-and-approval.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Use this reference when an Agent needs a business tool, another Agent or a",
+      "title": "Use capabilities and handle a human decision"
+    },
+    {
+      "aliases": [
+        "Choose a complete user journey"
+      ],
+      "id": "document.references.user-journeys",
+      "kind": "document",
+      "read": [
+        "references/user-journeys.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Each journey starts with the user outcome, separates administrator preparation from user actions, and ends with a saved-result check.",
+      "title": "Choose a complete user journey"
+    },
+    {
+      "aliases": [
+        "Check delivery and recover an incomplete request",
+        "Reopen the same result",
+        "Investigate the existing request first",
+        "Retry with the right identity of work"
+      ],
+      "id": "document.references.verification-and-recovery",
+      "kind": "document",
+      "read": [
+        "references/verification-and-recovery.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Use this reference before handing an Agent to its intended user or application.",
+      "title": "Check delivery and recover an incomplete request"
+    },
+    {
+      "aliases": [
+        "Nova Guide",
+        "Check the package",
+        "Work as Nova",
+        "Choose the next useful step",
+        "Match prerequisites to the stage"
+      ],
+      "id": "document.skill",
+      "kind": "document",
+      "read": [
+        "SKILL.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "name: nova-guide",
+      "title": "Nova Guide"
+    },
+    {
+      "aliases": [
+        "Nova Guide: learn, build and use NovaOS",
+        "Meet Nova",
+        "Develop an Agent progressively",
+        "Update the skill",
+        "Match the user's cloud interface",
+        "Recover from an interrupted replacement"
+      ],
+      "id": "document.updating",
+      "kind": "document",
+      "read": [
+        "README.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "For the full chapter-by-chapter reading route, open the [complete user manual](references/manual-guide.md). Its [linked source tree](references/manual-guide.md#complete-source-page-tree) includes all seventy-nine source pages, including nes",
+      "title": "Nova Guide: learn, build and use NovaOS"
+    },
+    {
+      "aliases": [
+        "Start with NovaOS",
+        "Talk with Nova",
+        "Choose a starting point",
+        "Build and try an Agent",
+        "Set up and access the platform",
+        "Verify and recover"
+      ],
+      "id": "document.user-guide",
+      "kind": "document",
+      "read": [
+        "USER-GUIDE.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "NovaOS helps people build and run Agents: software that accepts a task and returns a result. This skill is a guide, not a running Agent or a platform account. A Software Development Kit (SDK) is a library used in code; the Command-Line Inte",
+      "title": "Start with NovaOS"
+    },
+    {
+      "aliases": [
+        "pending human decision",
+        "resume approved action",
+        "reject action without write",
+        "approval continuation"
+      ],
+      "id": "task.action-continuation",
+      "kind": "task",
+      "read": [
+        "references/approval-decision-and-continuation.md",
+        "references/tools-and-approval.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Separate runtime approval from release review and verify the same task and destination after a decision.",
+      "title": "Continue a pending human decision"
+    },
+    {
+      "aliases": [
+        "design advanced agent",
+        "advanced agent",
+        "agent loop",
+        "select capabilities",
+        "complete tool catalog"
+      ],
+      "id": "task.agent-design",
+      "kind": "task",
+      "read": [
+        "references/developer-journey/capability-selection.md",
+        "references/developer-journey/native-guidance.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Design an advanced Agent using the authorized capability catalog. Match the intended design, local-trial, hosted-run or publish stage; static checks do not prove runtime or business success.",
+      "title": "Design an advanced Agent using the authorized capability catalog"
+    },
+    {
+      "aliases": [
+        "first local agent without account",
+        "local practice",
+        "first agent",
+        "beginner agent"
+      ],
+      "id": "task.agent-local-trial",
+      "kind": "task",
+      "read": [
+        "references/developer-journey/native-guidance.md",
+        "references/examples.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Build a first local Agent without a hosted account. Match the intended design, local-trial, hosted-run or publish stage; static checks do not prove runtime or business success.",
+      "title": "Build a first local Agent without a hosted account"
+    },
+    {
+      "aliases": [
+        "review agent manifest",
+        "agent manifest",
+        "check existing agent project",
+        "project preflight",
+        "manifest validation"
+      ],
+      "id": "task.agent-project-check",
+      "kind": "task",
+      "read": [
+        "references/developer-journey/project-preflight.md",
+        "references/developer-journey/manifest-guide.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Review an Agent manifest and project before execution. Match the intended design, local-trial, hosted-run or publish stage; static checks do not prove runtime or business success.",
+      "title": "Review an Agent manifest and project before execution"
+    },
+    {
+      "aliases": [
+        "scaffold",
+        "handler",
+        "develop",
+        "build an agent",
+        "complete build guide",
+        "input schema",
+        "structured result"
+      ],
+      "id": "task.build",
+      "kind": "task",
+      "read": [
+        "references/build-an-agent.md",
+        "references/concepts.md",
+        "references/studio-first-workflow.md"
+      ],
+      "source_ids": [
+        "sdk-docs",
+        "sdk-repository",
+        "cli-repository"
+      ],
+      "summary": "Follow a complete build chapter covering project setup, handlers, data contracts, task lifecycle, evaluation and hosted handover.",
+      "title": "Build an Agent"
+    },
+    {
+      "aliases": [
+        "interface",
+        "invoke",
+        "result",
+        "file upload",
+        "download file",
+        "artifact",
+        "reopen result",
+        "result retention"
+      ],
+      "id": "task.choose-caller",
+      "kind": "task",
+      "read": [
+        "references/interfaces-and-results.md",
+        "references/concepts.md"
+      ],
+      "source_ids": [
+        "sdk-docs"
+      ],
+      "summary": "Select a supported interface and reopen the same saved result.",
+      "title": "Choose a caller and retrieve results"
+    },
+    {
+      "aliases": [
+        "staging login",
+        "fresh mac login",
+        "iam-url",
+        "oidc issuer",
+        "repeated oidc path",
+        "unknown environment",
+        "first cli login",
+        "NOVAOS_IAM_URL"
+      ],
+      "id": "task.cli-login",
+      "kind": "task",
+      "read": [
+        "references/cli-environment-and-login.md",
+        "references/setup-and-compatibility.md",
+        "references/authentication.md"
+      ],
+      "source_ids": [
+        "cli-repository"
+      ],
+      "summary": "Create a missing hosted profile, distinguish IAM base from OIDC issuer, inspect overrides and verify the signed-in identity.",
+      "title": "Configure a hosted CLI environment and recover first login"
+    },
+    {
+      "aliases": [
+        "evaluate",
+        "quality",
+        "saved output"
+      ],
+      "id": "task.evaluation",
+      "kind": "task",
+      "read": [
+        "references/evaluation.md",
+        "references/interfaces-and-results.md"
+      ],
+      "source_ids": [
+        "sdk-docs"
+      ],
+      "summary": "Assess an actual result against its task and supporting evidence.",
+      "title": "Evaluate a saved output"
+    },
+    {
+      "aliases": [
+        "agent example",
+        "python example",
+        "example code",
+        "greeting agent",
+        "policy agent",
+        "runnable agent"
+      ],
+      "id": "task.examples",
+      "kind": "task",
+      "read": [
+        "references/examples.md",
+        "references/example_agent.py",
+        "references/example_policy_agent.py",
+        "references/example_client.py"
+      ],
+      "source_ids": [
+        "sdk-docs",
+        "skill-repository"
+      ],
+      "summary": "Choose a complete Python server, supply a local endpoint and retrieve the same A2A task.",
+      "title": "Run the greeting and structured-policy Agent examples"
+    },
+    {
+      "aliases": [
+        "configuration",
+        "fields",
+        "secrets"
+      ],
+      "id": "task.installation-config",
+      "kind": "task",
+      "read": [
+        "references/installation-configuration.md",
+        "references/studio-knowledge-and-connections.md"
+      ],
+      "source_ids": [
+        "sdk-docs"
+      ],
+      "summary": "Prepare ordinary fields, models and protected configuration for the target installation.",
+      "title": "Configure an installation"
+    },
+    {
+      "aliases": [
+        "knowledge",
+        "documents",
+        "model",
+        "retrieval",
+        "file versus knowledge",
+        "memory scope"
+      ],
+      "id": "task.knowledge-model",
+      "kind": "task",
+      "read": [
+        "references/knowledge-and-models.md",
+        "references/studio-knowledge-and-connections.md"
+      ],
+      "source_ids": [
+        "sdk-docs"
+      ],
+      "summary": "Select suitable model and document resources and check their availability.",
+      "title": "Prepare knowledge and model resources"
+    },
+    {
+      "aliases": [
+        "document indexed but no results",
+        "uploaded document no answer",
+        "knowledge ingestion",
+        "wrong source citation",
+        "grounded answer validation"
+      ],
+      "id": "task.knowledge-validation",
+      "kind": "task",
+      "read": [
+        "references/knowledge-ingestion-and-answer-validation.md",
+        "references/studio-knowledge-and-connections.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Check processing, selected library, returned passages and answer support before changing prompts.",
+      "title": "Validate retrieval and a source-backed answer"
+    },
+    {
+      "aliases": [
+        "microsoft graph onedrive sharepoint consent reauth",
+        "microsoft",
+        "graph",
+        "onedrive",
+        "sharepoint",
+        "consent",
+        "reauth"
+      ],
+      "id": "task.microsoft-connection",
+      "kind": "task",
+      "read": [
+        "references/microsoft-connection.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Connect Microsoft with bounded user access using the complete reviewed chapter and the intended caller.",
+      "title": "Connect Microsoft with bounded user access"
+    },
+    {
+      "aliases": [
+        "where should I start",
+        "documentation structure",
+        "manual vs references",
+        "knowledge map",
+        "what should I read"
+      ],
+      "id": "task.navigation",
+      "kind": "task",
+      "read": [
+        "README.md",
+        "references/knowledge-map.md",
+        "references/INDEX.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Choose a reading route from zero prior knowledge and locate the right concept, procedure or scenario card.",
+      "title": "Find a starting point and understand the knowledge structure"
+    },
+    {
+      "aliases": [
+        "self check",
+        "environment check",
+        "macos",
+        "mac",
+        "prerequisites",
+        "first step"
+      ],
+      "id": "task.preflight",
+      "kind": "task",
+      "read": [
+        "references/start-here.md",
+        "references/setup-and-compatibility.md"
+      ],
+      "source_ids": [
+        "skill-repository",
+        "sdk-docs",
+        "cli-repository"
+      ],
+      "summary": "Check the supported workstation and local tool prerequisites before installation or deployment.",
+      "title": "Check the environment before setup or deployment"
+    },
+    {
+      "aliases": [
+        "failure",
+        "troubleshooting",
+        "retry",
+        "logs",
+        "timeout",
+        "uncertain request"
+      ],
+      "id": "task.recovery",
+      "kind": "task",
+      "read": [
+        "references/verification-and-recovery.md",
+        "references/operations-and-troubleshooting.md"
+      ],
+      "source_ids": [
+        "sdk-docs"
+      ],
+      "summary": "Inspect the existing run and external effects before selecting a recovery path.",
+      "title": "Investigate a failed or uncertain run"
+    },
+    {
+      "aliases": [
+        "install sdk",
+        "install cli",
+        "sdk installation",
+        "cli installation",
+        "compatibility"
+      ],
+      "id": "task.setup",
+      "kind": "task",
+      "read": [
+        "references/setup-and-compatibility.md",
+        "references/learning-path.md"
+      ],
+      "source_ids": [
+        "sdk-docs",
+        "sdk-repository",
+        "cli-repository"
+      ],
+      "summary": "Check compatibility and prepare the project environment.",
+      "title": "Prepare the SDK and CLI"
+    },
+    {
+      "aliases": [
+        "studio modules router parallel loop condition",
+        "studio",
+        "modules",
+        "router",
+        "parallel",
+        "loop",
+        "condition"
+      ],
+      "id": "task.studio-modules",
+      "kind": "task",
+      "read": [
+        "references/studio-modules.md",
+        "references/agent-collaboration.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Choose Studio modules and branch patterns using the complete reviewed chapter and the intended caller.",
+      "title": "Choose Studio modules and branch patterns"
+    },
+    {
+      "aliases": [
+        "published chat differs from editor",
+        "first workflow output",
+        "previous note in new answer",
+        "blank chat output",
+        "studio workflow validation"
+      ],
+      "id": "task.studio-validation",
+      "kind": "task",
+      "read": [
+        "references/studio-first-workflow-validation.md",
+        "references/studio-publish-and-deliver.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Compare independent inputs and the selected output before relying on an editor or published chat result.",
+      "title": "Validate the first Studio workflow"
+    },
+    {
+      "aliases": [
+        "tool example",
+        "tool helper",
+        "mcp discovery example",
+        "file tool example"
+      ],
+      "id": "task.tool-examples",
+      "kind": "task",
+      "read": [
+        "references/examples.md",
+        "references/example_tool_helpers.py",
+        "references/tools-and-approval.md"
+      ],
+      "source_ids": [
+        "sdk-docs",
+        "skill-repository"
+      ],
+      "summary": "Reuse tool discovery, known-file retrieval and fixed calculation only with a configured authorized context.",
+      "title": "Adapt discovery and bounded tool helper fragments"
+    },
+    {
+      "aliases": [
+        "tools",
+        "approval",
+        "human in the loop",
+        "HITL",
+        "tool input schema",
+        "child agent",
+        "specialist installation",
+        "external research"
+      ],
+      "id": "task.tools-hitl",
+      "kind": "task",
+      "read": [
+        "references/tools-and-approval.md",
+        "references/verification-and-recovery.md"
+      ],
+      "source_ids": [
+        "sdk-docs"
+      ],
+      "summary": "Plan supported actions and human decision points before external effects.",
+      "title": "Use tools and human approval"
+    },
+    {
+      "aliases": [
+        "Agent2Agent"
+      ],
+      "id": "term.a2a",
+      "kind": "term",
+      "read": [
+        "references/concepts.md",
+        "references/setup-and-compatibility.md"
+      ],
+      "source_ids": [
+        "sdk-docs",
+        "sdk-repository"
+      ],
+      "summary": "Agent2Agent, the protocol used by the package's SDK 2.x Python examples.",
+      "title": "A2A"
+    },
+    {
+      "aliases": [
+        "direct A2A task"
+      ],
+      "id": "term.a2a-task",
+      "kind": "term",
+      "read": [
+        "references/concepts.md",
+        "references/interfaces-and-results.md"
+      ],
+      "source_ids": [
+        "sdk-docs",
+        "sdk-repository"
+      ],
+      "summary": "A task returned by the direct A2A interface, identified by its Task ID and containing state and artifacts.",
+      "title": "A2A Task"
+    },
+    {
+      "aliases": [
+        "NovaOS Agent"
+      ],
+      "id": "term.agent",
+      "kind": "term",
+      "read": [
+        "references/concepts.md",
+        "references/build-an-agent.md"
+      ],
+      "source_ids": [
+        "sdk-docs",
+        "sdk-repository"
+      ],
+      "summary": "A program that accepts input, performs a defined task, and returns a result using rules, models, tools, or a combination.",
+      "title": "Agent"
+    },
+    {
+      "aliases": [
+        "reason act observe",
+        "agent execution loop"
+      ],
+      "id": "term.agent-loop",
+      "kind": "term",
+      "read": [
+        "references/developer-journey/capability-selection.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "A bounded cycle that observes task state, selects an allowed action, checks the result and continues, requests input or stops. It may use deterministic steps; a model and persistent memory are not always needed.",
+      "title": "Agent loop"
+    },
+    {
+      "aliases": [
+        "manifest.json",
+        "agent declaration"
+      ],
+      "id": "term.agent-manifest",
+      "kind": "term",
+      "read": [
+        "references/developer-journey/manifest-guide.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "A JSON declaration of an Agent package and its runtime contract. It is separate from this instruction package snapshot and the private project review record. A2A declaration, actual handler and caller must agree.",
+      "title": "Agent manifest"
+    },
+    {
+      "aliases": [
+        "human approval",
+        "runtime decision"
+      ],
+      "id": "term.approval",
+      "kind": "term",
+      "read": [
+        "references/tools-and-approval.md",
+        "references/operations-and-troubleshooting.md"
+      ],
+      "source_ids": [
+        "sdk-docs",
+        "skill-repository"
+      ],
+      "summary": "A person's decision about an individual pending action, handled through the configured supported continuation mechanism.",
+      "title": "Runtime approval"
+    },
+    {
+      "aliases": [
+        "calling identity"
+      ],
+      "id": "term.caller",
+      "kind": "term",
+      "read": [
+        "references/authentication.md",
+        "references/interfaces-and-results.md"
+      ],
+      "source_ids": [
+        "sdk-docs",
+        "skill-repository"
+      ],
+      "summary": "The user or application identity that invokes an Agent through a supported interface in an organization.",
+      "title": "Caller"
+    },
+    {
+      "aliases": [
+        "CLI",
+        "novaos-cli"
+      ],
+      "id": "term.cli",
+      "kind": "term",
+      "read": [
+        "references/company-and-product.md",
+        "references/setup-and-compatibility.md"
+      ],
+      "source_ids": [
+        "cli-repository"
+      ],
+      "summary": "A separately installed command-line tool for supported Agent project, build and publication operations.",
+      "title": "NovaOS CLI"
+    },
+    {
+      "aliases": [
+        "embedding model",
+        "vector dimensions"
+      ],
+      "id": "term.embedding",
+      "kind": "term",
+      "read": [
+        "references/knowledge-ingestion-and-answer-validation.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Configuration that converts source text and queries into comparable representations for retrieval; it is separate from the answer-generation model.",
+      "title": "Embedding configuration"
+    },
+    {
+      "aliases": [
+        "request key"
+      ],
+      "id": "term.idempotency-key",
+      "kind": "term",
+      "read": [
+        "references/verification-and-recovery.md",
+        "references/operations-and-troubleshooting.md"
+      ],
+      "source_ids": [
+        "sdk-docs",
+        "skill-repository"
+      ],
+      "summary": "A request key retained with the unchanged body when retrying the same uncertain submission where the route supports that contract.",
+      "title": "Idempotency key"
+    },
+    {
+      "aliases": [
+        "installation",
+        "installed instance"
+      ],
+      "id": "term.installation",
+      "kind": "term",
+      "read": [
+        "references/concepts.md",
+        "references/deployment-workflow.md"
+      ],
+      "source_ids": [
+        "sdk-docs",
+        "skill-repository"
+      ],
+      "summary": "An Agent installation owned by a user or Service Account and identified by its Instance ID.",
+      "title": "Installation instance"
+    },
+    {
+      "aliases": [
+        "installation ID"
+      ],
+      "id": "term.instance-id",
+      "kind": "term",
+      "read": [
+        "references/concepts.md",
+        "references/interfaces-and-results.md"
+      ],
+      "source_ids": [
+        "sdk-docs",
+        "skill-repository"
+      ],
+      "summary": "The identifier of a particular installation owned by a user or Service Account.",
+      "title": "Instance ID"
+    },
+    {
+      "aliases": [
+        "instruction package"
+      ],
+      "id": "term.instruction-package",
+      "kind": "term",
+      "read": [
+        "references/concepts.md",
+        "SKILL.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "A collection of guidance loaded by an assistant; loading it does not create a hosted Agent.",
+      "title": "Instruction skill package"
+    },
+    {
+      "aliases": [
+        "Knowledge",
+        "document collection"
+      ],
+      "id": "term.knowledge",
+      "kind": "term",
+      "read": [
+        "references/knowledge-and-models.md",
+        "references/studio-knowledge-and-connections.md"
+      ],
+      "source_ids": [
+        "sdk-docs",
+        "skill-repository"
+      ],
+      "summary": "A collection of processed documents used for retrieval; successful upload alone does not prove relevant passages can be retrieved.",
+      "title": "Knowledge collection"
+    },
+    {
+      "aliases": [
+        "Agent manifest"
+      ],
+      "id": "term.manifest",
+      "kind": "term",
+      "read": [
+        "references/concepts.md",
+        "references/build-an-agent.md"
+      ],
+      "source_ids": [
+        "sdk-docs",
+        "cli-repository"
+      ],
+      "summary": "A package declaration describing an Agent's identity, interfaces, configuration, and dependencies.",
+      "title": "Manifest"
+    },
+    {
+      "aliases": [
+        "language model"
+      ],
+      "id": "term.model",
+      "kind": "term",
+      "read": [
+        "references/knowledge-and-models.md",
+        "references/studio-knowledge-and-connections.md"
+      ],
+      "source_ids": [
+        "sdk-docs",
+        "skill-repository"
+      ],
+      "summary": "A language model used by an Agent when the task requires it, subject to supported configuration and caller access.",
+      "title": "Model"
+    },
+    {
+      "aliases": [
+        "Nova OS"
+      ],
+      "id": "term.novaos",
+      "kind": "term",
+      "read": [
+        "references/company-and-product.md",
+        "references/concepts.md"
+      ],
+      "source_ids": [
+        "novaos-overview",
+        "orbitronai-website"
+      ],
+      "summary": "The platform described by OrbitronAI for governed Agent operations, workflows, integrations and distribution.",
+      "title": "NovaOS"
+    },
+    {
+      "aliases": [
+        "OrbitronAI company"
+      ],
+      "id": "term.orbitronai",
+      "kind": "term",
+      "read": [
+        "references/company-and-product.md"
+      ],
+      "source_ids": [
+        "orbitronai-website"
+      ],
+      "summary": "The company that presents NovaOS and related enterprise AI Agent product suites.",
+      "title": "OrbitronAI"
+    },
+    {
+      "aliases": [
+        "publishing identity"
+      ],
+      "id": "term.publisher",
+      "kind": "term",
+      "read": [
+        "references/concepts.md",
+        "references/deployment-workflow.md"
+      ],
+      "source_ids": [
+        "sdk-docs",
+        "cli-repository"
+      ],
+      "summary": "The publishing identity used for an Agent release; publishing access is distinct from consumer access.",
+      "title": "Publisher"
+    },
+    {
+      "aliases": [
+        "run",
+        "Agent run"
+      ],
+      "id": "term.run",
+      "kind": "term",
+      "read": [
+        "references/concepts.md",
+        "references/interfaces-and-results.md"
+      ],
+      "source_ids": [
+        "sdk-docs",
+        "skill-repository"
+      ],
+      "summary": "A platform execution whose status and saved result are associated with a Run ID.",
+      "title": "Platform run"
+    },
+    {
+      "aliases": [
+        "platform Run ID"
+      ],
+      "id": "term.run-id",
+      "kind": "term",
+      "read": [
+        "references/concepts.md",
+        "references/interfaces-and-results.md"
+      ],
+      "source_ids": [
+        "sdk-docs",
+        "skill-repository"
+      ],
+      "summary": "The identifier returned for a platform execution and used to correlate that run with its saved result.",
+      "title": "Run ID"
+    },
+    {
+      "aliases": [
+        "SDK",
+        "NovaOS Agent SDK"
+      ],
+      "id": "term.sdk",
+      "kind": "term",
+      "read": [
+        "references/company-and-product.md",
+        "references/setup-and-compatibility.md"
+      ],
+      "source_ids": [
+        "sdk-repository",
+        "sdk-docs"
+      ],
+      "summary": "A programming library for building or calling NovaOS Agents with a compatible version and supported protocol.",
+      "title": "Python SDK"
+    },
+    {
+      "aliases": [
+        "Agent operation"
+      ],
+      "id": "term.skill",
+      "kind": "term",
+      "read": [
+        "references/concepts.md",
+        "references/build-an-agent.md"
+      ],
+      "source_ids": [
+        "sdk-docs",
+        "sdk-repository"
+      ],
+      "summary": "A named operation offered by a particular Agent with an input and output contract.",
+      "title": "Agent skill"
+    },
+    {
+      "aliases": [
+        "tool operation"
+      ],
+      "id": "term.tool",
+      "kind": "term",
+      "read": [
+        "references/tools-and-approval.md",
+        "references/studio-knowledge-and-connections.md"
+      ],
+      "source_ids": [
+        "sdk-docs",
+        "skill-repository"
+      ],
+      "summary": "An available operation an Agent can call when its identity, connection, arguments, and permitted data scope are prepared.",
+      "title": "Tool"
+    },
+    {
+      "aliases": [
+        "Studio workflow"
+      ],
+      "id": "term.workflow",
+      "kind": "term",
+      "read": [
+        "references/concepts.md",
+        "references/studio-editor-and-recovery.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "A connected process composed of steps, which can be built visually in Studio or assembled in code.",
+      "title": "Workflow"
+    }
+  ],
+  "schema_version": 1,
+  "source_hashes": [
+    {
+      "path": "README.md",
+      "sha256": "a8ea1363589bc17167620a2a727b966a554158f04046875fda22d820e8b91f40"
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "63273643338ec785ba630463059196dac8d730bd604928acbdcc8b7fa90bbbc9"
+    },
+    {
+      "path": "USER-GUIDE.md",
+      "sha256": "2428030d9617448635c33650aeb801a6666b3cb430795d44b3dd9a0f8517d1c6"
+    },
+    {
+      "path": "references/INDEX.md",
+      "sha256": "f44c4271d16acdeccd17fa6bd82f296fda659437dfd1bebb181012665025e39e"
+    },
+    {
+      "path": "references/agent-collaboration.md",
+      "sha256": "099fc9b32f27f7bf3afdb1cfd5dda178a0a327c50950273fcb2d99a5d16c2de0"
+    },
+    {
+      "path": "references/application-integration.md",
+      "sha256": "1474f755ba7e81dbdc48e40afe4cc2a7d6c9c138d8183de1abe5f60cb6fa9a07"
+    },
+    {
+      "path": "references/approval-decision-and-continuation.md",
+      "sha256": "7d87d9aac8ffb3213cbbe22619d0562f222446ed0097925d65a31f0231198f03"
+    },
+    {
+      "path": "references/architecture-overview.md",
+      "sha256": "587c875db2429b884cd01be80641b6b5c6fede51d25c01a535fd3722baa717b4"
+    },
+    {
+      "path": "references/authentication.md",
+      "sha256": "1a5ff8b6b595a7cdf2d515f42d0543b68e902558fa5bda56744e675872998673"
+    },
+    {
+      "path": "references/build-an-agent.md",
+      "sha256": "38b56f2d5860766c0c0106f2a9dad950f37eb5ae0f281d188d045c57495d9c6c"
+    },
+    {
+      "path": "references/cli-environment-and-login.md",
+      "sha256": "5e50f428a54e1ad5eca4fe34f246ab152bb7c16b2dca3b28b32fe3d7090e99de"
+    },
+    {
+      "path": "references/company-and-product.md",
+      "sha256": "9f3d1a19f703d0c909a9604701993976c8199a8fae00d1804b97c9c7af41efe9"
+    },
+    {
+      "path": "references/concepts.md",
+      "sha256": "622f5215b488f00852b228c5e318298d7d988b7dc3e147e1d4ec76175440896a"
+    },
+    {
+      "path": "references/creative-configuration.md",
+      "sha256": "d773902eef276dacb5941b13a66864ade8c78412efb27b2bfafc2e7f3d249834"
+    },
+    {
+      "path": "references/deployment-workflow.md",
+      "sha256": "394a1d1eec05dd65702a26c5cffd05c3e939d5c4c15e04d35b5ee392434df31e"
+    },
+    {
+      "path": "references/developer-journey/capability-selection.md",
+      "sha256": "d20abe8210b01924e77c4b8046d69b8179bff0328c0726846e124f41492b6529"
+    },
+    {
+      "path": "references/developer-journey/manifest-guide.md",
+      "sha256": "3320bb453409f1ca26e92eaaf921dc26db6810892db78218ffef1f254cbe623b"
+    },
+    {
+      "path": "references/developer-journey/native-guidance.md",
+      "sha256": "58125da54dc69f11381727e40cf26c241ef6b229c57435e3d65552f439912dc5"
+    },
+    {
+      "path": "references/developer-journey/project-preflight.md",
+      "sha256": "a10118c12373ed94725dcbb2fc52bc1533dad8e632656e8bddb0c928fcffd159"
+    },
+    {
+      "path": "references/developer-journey/review-contract.md",
+      "sha256": "0ada371e2e29ba2d8badbc1e31087dbd17e47dad7cd6c0e910f7b2eb967e4ea1"
+    },
+    {
+      "path": "references/developer-journey/testing-and-cases.md",
+      "sha256": "eadf7f22b6124ac5c9ef9c2b61177649729c9875e0046ecd49d708457b042e9c"
+    },
+    {
+      "path": "references/environment-and-ui.md",
+      "sha256": "79fbb8a0e8c6d3993558c6c2623bcca3786031850873ddbd1120f66e091cbc75"
+    },
+    {
+      "path": "references/evaluation.md",
+      "sha256": "138d41fbd296402227b9da749c2a516e20c88e8b7943763df1767308b0d44af7"
+    },
+    {
+      "path": "references/example_agent.py",
+      "sha256": "ff469a16cb584ccfb6b9ce1abb8a149373d88b60b34edc40cbf25e5a1dece772"
+    },
+    {
+      "path": "references/example_client.py",
+      "sha256": "9ae30e1627219e1bf162200969596bf85622f62ae300c933427c192e5295fcae"
+    },
+    {
+      "path": "references/example_policy_agent.py",
+      "sha256": "87faec232bd1796be3ba30915320e0a152ec2c4c301f452de93bb662f3709655"
+    },
+    {
+      "path": "references/example_tool_helpers.py",
+      "sha256": "98450253650b489dae9e2077c18afd6d83e72f0c14c8f86c5a484b24b01733fe"
+    },
+    {
+      "path": "references/examples.md",
+      "sha256": "511ecb81c59bfee8d85ae7a1b300a795da2a62787f104f965221ee1ec69433c1"
+    },
+    {
+      "path": "references/glossary.md",
+      "sha256": "0e49466f094668f238f7c2256e126a63b7b3fa97918a973e1c19e7a9795fd615"
+    },
+    {
+      "path": "references/historical-compatibility.md",
+      "sha256": "1ffdb9f80b5f74f4a8c7b97b0f99e81da4d882c74b52db0daf076f158069c9f2"
+    },
+    {
+      "path": "references/installation-configuration.md",
+      "sha256": "85e20aeb1ba852a2612632e9893851d6332302556f81ee29ed63cbd89f910e7b"
+    },
+    {
+      "path": "references/interfaces-and-results.md",
+      "sha256": "ff9506c1f566fad93edfb2997470b7769ba25065243a8cf6f3b462a523cd05e1"
+    },
+    {
+      "path": "references/journey-deliver-and-use.md",
+      "sha256": "95bec6bc132289655c408a4dd1af5a9c1fa8918323e381249cbbaaead6480e62"
+    },
+    {
+      "path": "references/journey-external-research.md",
+      "sha256": "c2f060ac0529ace49d38aa828972a835af0acf680046a58576ca60d28206af51"
+    },
+    {
+      "path": "references/journey-first-access.md",
+      "sha256": "2e01dc6e991ca29c8a62d0f66cad59fe50abdd0ecf19bbd57fc7d1fb8c59d270"
+    },
+    {
+      "path": "references/journey-known-document.md",
+      "sha256": "0d9a0fb7faa1d3fa5898c9bfd78c77c94801fbe4ad99cf3a1d5eb132ee243746"
+    },
+    {
+      "path": "references/journey-reopen-result.md",
+      "sha256": "3b28f71daf59ef345ac9e1fadea786b92c4c3aaf712b8169f74a03f97477f9a8"
+    },
+    {
+      "path": "references/journey-review-before-action.md",
+      "sha256": "70b39f2a898aeeea469862e8b92d110b639f7d3968076ed5effb2e3a8c9b1cbe"
+    },
+    {
+      "path": "references/knowledge-and-models.md",
+      "sha256": "4c7f4cdc7d1559c0a07aee5420f7f41a03055f83089fa7f3b6fcbd35af516505"
+    },
+    {
+      "path": "references/knowledge-ingestion-and-answer-validation.md",
+      "sha256": "b4374bc481a5e628fc7a70211748a83b80947917fc0cde2afa4b4fdc6517b266"
+    },
+    {
+      "path": "references/knowledge-map.md",
+      "sha256": "f604d403dec7ae5c12cde2ccc40e31948a80777284fac0d7ce6ee5f4f132548a"
+    },
+    {
+      "path": "references/learning-path.md",
+      "sha256": "c6f214a3f7331047e1ac1c196e7fb3274778754e1aad0411b7e2bce0b8129691"
+    },
+    {
+      "path": "references/lookup-and-freshness.md",
+      "sha256": "db57bf4dd3bec5a7214b8cbdf4d72cab9a573987053bb053c29fac264800d346"
+    },
+    {
+      "path": "references/maintenance.md",
+      "sha256": "1ad8b43b367e46dbc5ea90a9415fbdce78add786e9298ddafd9d10b78f2c7af8"
+    },
+    {
+      "path": "references/manual-guide.md",
+      "sha256": "fa3c975cb888f78e74d60ba014eaebf518964fd709ad4cf4a9338fd290a3e863"
+    },
+    {
+      "path": "references/microsoft-connection.md",
+      "sha256": "57020c8222aaf5d87c53d3e78b4fe0e877a5d9bf70f761b4542b6209313f34fb"
+    },
+    {
+      "path": "references/nova-persona.md",
+      "sha256": "6ff05c0bcc174b36aac8ac084b60a63a391a49d13fa74165a1c4dc22abe37013"
+    },
+    {
+      "path": "references/operations-and-troubleshooting.md",
+      "sha256": "481189741fbfddf671d0205fd9c41c982054eb8bfa535066e2e6e2d565f1099d"
+    },
+    {
+      "path": "references/practice-journeys.md",
+      "sha256": "f337dd35ae6a430e3b9a03e465e951d3886058b72ffc1a692d75532d5079caa5"
+    },
+    {
+      "path": "references/setup-and-compatibility.md",
+      "sha256": "fbd5cfc162abfcc6ca2b99c6bd08cb7e3e81a5921cb6040d97a411737a197ed2"
+    },
+    {
+      "path": "references/start-here.md",
+      "sha256": "2095bdc154b4bd20e6676b90f29674c8cfc8913b56064091661ab2dea2e318bd"
+    },
+    {
+      "path": "references/studio-editor-and-recovery.md",
+      "sha256": "f504bd7c1a55c4bf896ba5f37bd31ef2e3f6367a0f0f20d7ccb5793fd76d0130"
+    },
+    {
+      "path": "references/studio-first-workflow-validation.md",
+      "sha256": "73c4e4fcd86f9dfa7594316f8598fb930b02384ca97e05c53429655e850d6051"
+    },
+    {
+      "path": "references/studio-first-workflow.md",
+      "sha256": "2b030a93a63e831a7e17d289d23094bd68855b5394db4a7f2d171673b3f00f82"
+    },
+    {
+      "path": "references/studio-knowledge-and-connections.md",
+      "sha256": "7cc0d452267bfb60fa12bb15e5ac900008d1470623dea0cd2d704d70d5b6cbc2"
+    },
+    {
+      "path": "references/studio-modules.md",
+      "sha256": "cc0dbae1a5330a00e309b5f3583ea2710eb644ad9c15d3d1c7bc435b53a9dc27"
+    },
+    {
+      "path": "references/studio-publish-and-deliver.md",
+      "sha256": "9869a45d4b97fa997931e2d9f7ecdf363a75c174e7011a4afcbc4de90bbab021"
+    },
+    {
+      "path": "references/studio-troubleshooting.md",
+      "sha256": "9bbe8a18a4fb210752a6d3ae40d4c39ea23a6f57008bb1ad1a81b5f1a640197a"
+    },
+    {
+      "path": "references/task-guide.md",
+      "sha256": "611e06782599197d9c069ffa33c24e96e17ff9ca7f793445bc8265081ca6524f"
+    },
+    {
+      "path": "references/tools-and-approval.md",
+      "sha256": "00b56597bd1147d4ac24246aff74d6dbddd03075917d34b87fef0bd3b5ba763c"
+    },
+    {
+      "path": "references/user-journeys.md",
+      "sha256": "c333a3545add2f0b00b6595ba506d0ed39785bc65a59cebfa1e5d040ea41f76d"
+    },
+    {
+      "path": "references/verification-and-recovery.md",
+      "sha256": "cbc0b9db94e4c8a7f275d0e117cd54d70f934a2359a88734317e8ce9723f8764"
+    },
+    {
+      "path": "scripts/check_workflow.py",
+      "sha256": "d6333b6347e8b46a64feb42c6ae1222954f2b3484984343f0b79e25f09d6716a"
+    }
+  ],
+  "sources": [
+    {
+      "id": "sdk-docs",
+      "purpose": "Check version-specific SDK behavior and API contracts.",
+      "title": "Public SDK documentation",
+      "url": "https://orbitronai-repo.github.io/novaos-agent-sdk/"
+    },
+    {
+      "id": "sdk-repository",
+      "purpose": "Inspect SDK source and distribution information.",
+      "title": "Public SDK source",
+      "url": "https://github.com/OrbitronAI-Repo/novaos-agent-sdk"
+    },
+    {
+      "id": "cli-repository",
+      "purpose": "Check CLI distribution and command documentation.",
+      "title": "Public CLI source",
+      "url": "https://github.com/OrbitronAI-Repo/novaos-cli"
+    },
+    {
+      "id": "skill-repository",
+      "purpose": "Obtain published instruction packages; availability must be checked separately.",
+      "title": "Public instruction package",
+      "url": "https://github.com/OrbitronAI-Repo/novaos-skills"
+    },
+    {
+      "id": "orbitronai-website",
+      "purpose": "Check the company's public product-family descriptions and stated capability boundaries.",
+      "title": "OrbitronAI company and product overview",
+      "url": "https://orbitronai.com/"
+    },
+    {
+      "id": "novaos-overview",
+      "purpose": "Check the public description of the platform, workflows, integration and Marketplace.",
+      "title": "NovaOS platform overview",
+      "url": "https://orbitronai.com/nova-os/"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": "2.0",
+  "name": "tutorial-library-policy",
+  "version": "0.1.0",
+  "protocol": "A2A",
+  "publisher": "<assigned-publisher>",
+  "base_image": "<approved-base-image>",
+  "language": "python",
+  "agent_module": "example_policy_agent:agent",
+  "skills": [
+    {
+      "name": "check-policy",
+      "description": "Check borrowing rules without creating a reservation.",
+      "input_schema": {
+        "type": "string"
+      }
+    }
+  ]
+}
