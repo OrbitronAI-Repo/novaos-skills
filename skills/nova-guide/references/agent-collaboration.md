@@ -40,4 +40,4 @@ Provider task operations and retention differ. Follow the provider's documented 
 
 Continue a waiting task with the required user input and the original task identity. Do not start a new run merely because a stream ended. Propagate an authorized cancellation to owned child tasks where the protocol supports it, then inspect each outcome; cancelling the parent does not prove all external work stopped. If the result of an external write is uncertain, inspect the destination and idempotency record before retrying.
 
-Inbound applications calling NovaOS use their separately configured [Service Account route](service-account-handover.md). An outbound liaison does not create an inbound A2A endpoint or grant an external caller any access.
+Inbound applications calling NovaOS use their separately configured [Application callers and installations](application-integration.md). An outbound liaison does not create an inbound A2A endpoint or grant an external caller any access.

@@ -13,7 +13,7 @@ Assistant: SKILL.md ──> package check + Nova persona ──> task route or l
                  current sources + target readback for action
 ```
 
-Use the [complete manual directory](manual-guide.md) when you want the whole reading sequence. Use the [coverage inventory](manual-coverage.json) to inspect which source topics were integrated, consolidated or kept as historical concepts.
+Use the [public chapter directory](manual-guide.md) to browse the topics in this package.
 
 ## What each part is for
 
@@ -26,9 +26,8 @@ Use the [complete manual directory](manual-guide.md) when you want the whole rea
 | [Concepts](concepts.md) and [glossary](glossary.md) | Overview of the model and defined terms with distinctions and further reading | A term or relationship is unclear |
 | [Knowledge index](INDEX.md) | Navigation across chapters, development references and cards | Browsing or selecting the next procedure |
 | `references/` | Concepts, setup, build and delivery guidance, access scenarios and operational procedures in one knowledge folder | The selected task needs their context or steps |
-| [Scenario cards](../references/INDEX.md#account-and-publisher-scenario-cards) and [focused cards](../references/INDEX.md#focused-knowledge-cards) | Bounded examples and decision paths for an access situation or symptom | The situation matches the card; read linked prerequisites too |
+| [Caller access](INDEX.md#caller-access) and [focused knowledge cards](INDEX.md#focused-knowledge-cards) | Check identity and diagnose a symptom | When access fails or a result needs investigation |
 | [Lookup](lookup-and-freshness.md), `scripts/lookup.py` and `references/index.json` | Deterministic term, task and document discovery using packaged records | Choosing a small set of relevant documents |
-| `references/access-scenarios.json` | Structured synthetic access examples, not account records or test results | Inspecting the examples behind access guidance |
 | [Update the skill](../README.md#update-the-skill) and `snapshot.json` | Package refresh procedure and inventory for integrity checking | Checking or staging an update |
 
 `references/` holds the knowledge, `scripts/` holds the local helpers, and

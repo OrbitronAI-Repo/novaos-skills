@@ -87,7 +87,7 @@ After the model can be selected, repeat the original note, the changed note and 
 
 If the run reports a model-access error or says the requested model is not a NovaOS-governed alias, the selected name has not passed the runtime's model-access check. A name appearing in the picker and a saved provider credential do not establish permission to run it.
 
-Ask your organization administrator for the exact model alias available to this workflow's organization and execution identity. Use [Prepare Models, Connectors and Connections](resource-administration.md) for that handoff. Select the approved alias through the supported model control and repeat both sample notes. Do not replace the provider key or bypass the runtime's access check to make the exercise continue. Confirm the actual answer in Output before proceeding to Chat or deployment.
+Ask your organization administrator for the exact model alias available to this workflow's organization and execution identity. Use [Resource access checks](studio-knowledge-and-connections.md) for that handoff. Select the approved alias through the supported model control and repeat both sample notes. Do not replace the provider key or bypass the runtime's access check to make the exercise continue. Confirm the actual answer in Output before proceeding to Chat or deployment.
 
 ## Model selection and continuing in Chat
 

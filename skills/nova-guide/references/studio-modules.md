@@ -232,7 +232,7 @@ This module selects tools made available through your NovaOS workspace. It requi
 
 ## Organization resources and the running workflow
 
-For modules using NovaOS-governed resources, ask the organization administrator to confirm the permitted model, connector or Connection in the same organization; see [Prepare Models, Connectors and Connections](resource-administration.md). A platform catalog entry, organization authorization and a configured Connection describe different preparation steps. Test the selected operation through the actual workflow identity. The administrator's successful configuration does not establish that the workflow can execute it. Studio saved credentials and direct external MCP connections still use their own supported setup described above.
+For modules using NovaOS-governed resources, ask the organization administrator to confirm the permitted model, connector or Connection in the same organization; see [Resource access checks](studio-knowledge-and-connections.md). A platform catalog entry, organization authorization and a configured Connection describe different preparation steps. Test the selected operation through the actual workflow identity. The administrator's successful configuration does not establish that the workflow can execute it. Studio saved credentials and direct external MCP connections still use their own supported setup described above.
 
 ## When to use the SDK
 

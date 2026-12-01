@@ -13,7 +13,7 @@ Start with the requested input, useful output, permitted data and destination. A
 | Read or change a connected system | [Tools and human decisions](../tools-and-approval.md) | Exact tool contract, actual caller's grant, destination and side effect; inspect the destination after a write |
 | Split work among specialists | [Agent collaboration](../agent-collaboration.md) | Input/output contracts, dependency order, child failures, cancellation and parent/child result readback |
 | Ask a person before continuing | [Decision and continuation](../approval-decision-and-continuation.md) | Actual supported waiting/continuation protocol and authorized decision-maker; a prompt or text saying “approved” is not runtime approval |
-| Track usage and operating limits | [Costs and limits](../costs-limits-and-audit.md) | Which limits are configured and enforced, what will be measured, and how the Agent stops when a limit is reached |
+| Track usage and operating limits | [Usage and budget checks](../journey-reopen-result.md) | Which limits are configured and enforced, what will be measured, and how the Agent stops when a limit is reached |
 
 An **Agent loop** repeatedly reads the current task state, selects an allowed next action, inspects the result and either continues, asks for input or stops. It can have a fixed sequence. An open-ended loop is unnecessary for a fixed greeting or policy rule. Bound repeated actions and define a useful failure result before adding a loop. See [concepts](../concepts.md) and [task lifecycle](../task-guide.md).
 
@@ -24,7 +24,7 @@ An **Agent loop** repeatedly reads the current task state, selects an allowed ne
 A static sample list is not the platform's live catalog. For an advanced request or a question about available integrations:
 
 1. Confirm the intended environment, organization and caller with [environment recognition](../environment-and-ui.md). Local design can record catalog access as unknown and continue without hosted calls.
-2. Use the current supported discovery route for that caller. The [bundled discovery helper](../example_tool_helpers.py) illustrates SDK tool descriptors for an already authorized execution context; it is not a standalone login flow. Follow [resource administration](../resource-administration.md) when discovery or access is missing.
+2. Use the current supported discovery route for that caller. The [bundled discovery helper](../example_tool_helpers.py) illustrates SDK tool descriptors for an already authorized execution context; it is not a standalone login flow. Follow [Resource access checks](../studio-knowledge-and-connections.md) when discovery or access is missing.
 3. Retain all returned pages and descriptors in a private project record. A partial page, empty response, access denial and unavailable service are different observations. Never turn a failure into a claim that a capability does not exist.
 4. Present categories and search over the retained catalog; keep every returned descriptor available. Select only a small relevant subset for the task. Do not call every tool to see what it does.
 5. Reconfirm the selected contract and permissions before execution. Catalog visibility alone does not prove invocation rights or downstream resource access.

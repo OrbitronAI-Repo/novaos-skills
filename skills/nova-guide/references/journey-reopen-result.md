@@ -35,7 +35,7 @@ Open **Org Console**, check **Tenant**, and identify the intended Agent or insta
 
 Open **Manage → LLM Overrides**. Find the required model and inspect **Health** separately from **Status**. Enabled does not imply Healthy or a successful model call.
 
-For spending, open **Manage → Budgets** and inspect the organization limit and whether it is a platform default or an override. If authorized to change it, save the agreed amount, reload and check persistence. A limit is not spend-to-date. Read [Spending and Budgets](costs-limits-and-audit.md) for the current behavior.
+For spending, open **Manage → Budgets** and inspect the organization limit and whether it is a platform default or an override. If authorized to change it, save the agreed amount, reload and check persistence. A limit is not spend-to-date. Ask the administrator where to read actual spend in this deployment.
 
 After **Reset to default**, reload and confirm the effective value. If the override remains or an error appears, obtain administrator assistance. Do not rely on a setting to block requests unless its enforcement label says it does. Read the enforcement labels and verify the permitted and rejected request behavior for the intended caller with the budget owner. Saving a setting alone is not proof of enforcement; verify any separately billed provider usage with that provider.
 
@@ -57,7 +57,7 @@ If a record is missing, check permissions, filters and available history before 
 
 ## Detailed operating procedures
 
-[Organization Console](organization-console.md) · [Failed Runs and Logs](run-diagnostics.md) · [Spending and Budgets](costs-limits-and-audit.md) · [Publisher Resource Access](publisher-governance.md).
+[Investigate failed runs](operations-and-troubleshooting.md) or [verify a release](deployment-workflow.md).
 
 ## Continue your work
 

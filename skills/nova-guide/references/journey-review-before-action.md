@@ -16,7 +16,7 @@ For Studio tool approval, the builder must provide a deployed, authorized workfl
 
 ### Check which approval you are performing
 
-This journey concerns a decision about an individual action during execution. A packaged MCP's publication approval is a separate administrator procedure: **Tool Reviews → Approve → Activate**, followed by **Tool Health**. Registering an external MCP endpoint uses another review path. Follow [MCP setup, approval and activation](resource-administration.md) for those procedures and their current documented limitations.
+This journey concerns a decision about an individual action during execution. A packaged MCP's publication approval is a separate administrator procedure: **Tool Reviews → Approve → Activate**, followed by **Tool Health**. Registering an external MCP endpoint uses another review path. Ask the platform operator for the supported registration or activation procedure for your deployment.
 
 A connected, healthy tool can still stop an action to wait for a human decision even when the call itself returned successfully. Inspect the exact request and run to establish whether an actual pending decision and supported continuation exist. Do not infer a resumable pause or approval record from the response alone. Inspect the execution result and destination before treating the action as successful.
 

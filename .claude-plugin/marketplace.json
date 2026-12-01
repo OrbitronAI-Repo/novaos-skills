@@ -1,0 +1,15 @@
+{
+  "name": "novaos-skills",
+  "description": "Skills for building with NovaOS",
+  "owner": {
+    "name": "OrbitronAI"
+  },
+  "plugins": [
+    {
+      "name": "novaos",
+      "source": ".",
+      "description": "NovaOS skills: Nova Guide helps you learn NovaOS, build and test Agents, and publish them.",
+      "license": "AGPL-3.0-only"
+    }
+  ]
+}

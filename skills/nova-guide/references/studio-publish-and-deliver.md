@@ -16,7 +16,7 @@ Studio's deployment dialog provides **General**, **API**, **Chat**, and **Templa
 
 Run the complete-note and missing-deadline examples. Confirm the final output reference and model credential. Remove unused tool actions and choose the intended audience. You need permission to deploy the workflow and configure the selected delivery channel.
 
-For NovaOS-governed dependencies, have the organization administrator confirm the required model, connector grants and Connection for the selected organization before delivery; use [Prepare Models, Connectors and Connections](resource-administration.md). Keep the workflow's actual execution identity and intended consumer access explicit. Owner or Tenant admin status does not by itself grant Studio deployment rights, and a successful administrator configuration does not prove the published workflow can call a resource. Test both the permitted consumer result and an appropriate access denial using separate accounts.
+For NovaOS-governed dependencies, have the organization administrator confirm the required model, connector grants and Connection for the selected organization before delivery; use [Resource access checks](studio-knowledge-and-connections.md). Keep the workflow's actual execution identity and intended consumer access explicit. Owner or Tenant admin status does not by itself grant Studio deployment rights, and a successful administrator configuration does not prove the published workflow can call a resource. Test both the permitted consumer result and an appropriate access denial using separate accounts.
 
 Use the fictional Meeting Notes inputs for your first deployment.
 

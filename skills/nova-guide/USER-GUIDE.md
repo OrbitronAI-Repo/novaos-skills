@@ -8,10 +8,10 @@ NovaOS helps people build and run Agents: software that accepts a task and retur
 
 ## Choose a starting point
 
-- **Use an Agent supplied to you:** obtain its entry, permitted account and example task from its provider. Submit the example, inspect the result and reopen it if supported. You do not need developer tools just to use a supplied interface. If access fails, see [account access](references/account-access.md).
+- **Use an Agent supplied to you:** obtain its entry, permitted account and example task from its provider. Submit the example, inspect the result and reopen it if supported. You do not need developer tools just to use a supplied interface. If access fails, see [First access](references/journey-first-access.md).
 - **Build a visual workflow:** start with the [first Studio workflow](references/studio-first-workflow.md). Opening Studio does not publish it.
 - **Build your first Python Agent, review an existing project, or design an advanced Agent:** open [the guided developer entry](SKILL.md). The assistant will reuse your known choices and help with the next necessary decision.
-- **Learn first:** read [company and product basics](references/company-and-product.md), the [knowledge map](references/knowledge-map.md), or the [complete manual](references/manual-guide.md). The [coverage inventory](references/manual-coverage.json) retains the complete source tree and its parent relationships.
+- **Learn first:** read [company and product basics](references/company-and-product.md), the [knowledge map](references/knowledge-map.md), or the [complete manual](references/manual-guide.md).
 
 ## Build and try an Agent
 
@@ -23,10 +23,10 @@ Each Agent needs its own manifest and an actual A2A implementation. The manifest
 
 Reading and design do not require installation or a hosted account. This package's deployment guidance supports macOS only. Before installing developer tools or deploying, run the read-only [environment check](references/start-here.md), then follow [SDK and CLI setup](references/setup-and-compatibility.md). The workstation check and project check are separate. The local greeting described in the setup guide requires no NovaOS account or model key.
 
-Hosted work requires an actual provider, service entry, organization and permission for the intended action. Before CLI sign-in, follow [environment and login](references/cli-environment-and-login.md). Use the [new-account journey](references/new-account-journey.md), [Publisher access](references/publisher-access.md), and [release and caller access](references/release-and-caller-access.md) for missing prerequisites. Never invent a service address or share credentials in chat.
+Hosted work requires an actual provider, service entry, organization and permission for the intended action. Before CLI sign-in, follow [environment and login](references/cli-environment-and-login.md). For missing access, ask the deployment owner to confirm your organization, Publisher association and permission to submit. Use [deployment](references/deployment-workflow.md) to verify release and installation.
 
 The skill checks its own version and integrity at each independent use; its version is distinct from the SDK, CLI and platform versions. Follow the [update and recovery guide](README.md#check-the-version-on-each-use) for the actual status. A local setup check does not establish hosted access.
 
 ## Verify and recover
 
-Publication, approval, installation, invocation and a successful business task are separate outcomes. For a real task, compare the actual result with the expected result, inspect effects, and reopen saved output when supported. For an uncertain external action, read back its original state before retrying. Use [verification and recovery](references/verification-and-recovery.md), [tools and human decisions](references/tools-and-approval.md), and [costs and limits](references/costs-limits-and-audit.md) for the relevant issue. Use fictional examples and redact private details when asking for help.
+Publication, approval, installation, invocation and a successful business task are separate outcomes. For a real task, compare the actual result with the expected result, inspect effects, and reopen saved output when supported. For an uncertain external action, read back its original state before retrying. Use [verification and recovery](references/verification-and-recovery.md), [tools and human decisions](references/tools-and-approval.md), and [Usage and budget checks](references/journey-reopen-result.md) for the relevant issue. Use fictional examples and redact private details when asking for help.

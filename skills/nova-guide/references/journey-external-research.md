@@ -67,7 +67,7 @@ The useful result is a reviewed answer to the starting question. Before reusing 
 
 ## Use the appropriate integration guide
 
-For a backend application calling NovaOS, follow [Connect Your Application — Service Accounts](service-account-handover.md). Use the interface supported in your environment and an installation owned by that application account. Outbound research with external Agents does not establish that an inbound application call is configured.
+For a backend application calling NovaOS, follow [Application callers and installations](application-integration.md). Use the interface supported in your environment and an installation owned by that application account. Outbound research with external Agents does not establish that an inbound application call is configured.
 
 For a local A2A and requester-confirmation exercise, use [Multi-Agent Library Requests](agent-collaboration.md), which explains the contracts and links the bundled policy and workflow examples. Its local behavior is separate from this external research integration.
 

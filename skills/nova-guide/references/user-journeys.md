@@ -9,4 +9,4 @@ Each journey starts with the user outcome, separates administrator preparation f
 - [Review before an action](journey-review-before-action.md)
 - [Trace and reopen a result](journey-reopen-result.md)
 
-If you cannot sign in, see [account access](account-access.md). If the task is code authoring, see [the build chapter](build-an-agent.md).
+If you cannot sign in, see [First access](journey-first-access.md). If the task is code authoring, see [the build chapter](build-an-agent.md).

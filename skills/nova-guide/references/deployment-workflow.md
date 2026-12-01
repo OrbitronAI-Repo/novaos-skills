@@ -28,6 +28,8 @@ together. Exclude credentials and unrelated files from the build context. Prepar
 dependency wheels for the container's Python version and architecture rather
 than copying a workstation environment.
 
+Activate the project’s SDK environment in the shell where you run the CLI. The publication command also imports the Agent Card emitter on the workstation. Confirm that both the workstation environment and the Dockerfile use the SDK version tested with your Agent. The CLI 2.1.0 Python scaffold may still pin an older TestPyPI release; for this greeting example use the dependencies in [setup and compatibility](setup-and-compatibility.md) and [bundled Python examples](examples.md).
+
 Validate the manifest, build the exact target image, and repeat valid-input,
 invalid-skill and correction checks against that artifact. Keep protocol, health
 route, port and input/output schemas consistent with the selected example.

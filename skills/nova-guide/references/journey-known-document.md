@@ -14,7 +14,7 @@ First [identify the current deployment and page](environment-and-ui.md). The con
 
 ## Before you begin
 
-**For this Studio exercise,** you need access to the correct Studio workspace, the fictional source document, a Knowledge Base with working storage and embedding configuration, an allowed model and the worked-example workflow. Follow the source and workflow preparation instructions in [Grounded Library Answers](examples.md). Read [Knowledge and Connections](studio-knowledge-and-connections.md) for resource setup.
+Ask the workspace owner for the prepared library workflow and its fictional source document. Verify access to their Studio workspace, Knowledge Base and model. For general setup, see [Knowledge and Connections](studio-knowledge-and-connections.md).
 
 **Starting input:** The tutorial document and a precise question. **Completion:** A source-linked answer that matches the document, with an explicit review path for unsupported questions.
 
@@ -22,7 +22,7 @@ First [identify the current deployment and page](environment-and-ui.md). The con
 
 In Studio, select the intended workspace. Open **Knowledge Base** and choose the library where the document belongs.
 
-Choose **Add Documents** and select the bundled [fictional library source](studio-library-source.md). Confirm that the deployment accepts Markdown; otherwise save its exact text to a plain-text file supported by that upload control. Choose **Upload** and wait for processing before moving on.
+Choose **Add Documents** and upload the exercise document supplied by the workspace owner in a supported format. Wait for processing before moving on.
 
 ## Step 2 — Verify the document and connect retrieval
 
@@ -56,7 +56,7 @@ If you replace or correct the source document, wait for the new ingest to finish
 
 ## Complete setup and example
 
-[Grounded Library Answers](examples.md) provides the source-document and workflow instructions for this exercise.
+The workspace owner supplies the worked example and its source separately. To practice with files in this package, use the [local Python greeting example](examples.md).
 
 ## If the journey stops
 

@@ -8,7 +8,7 @@ Start with the installation steps and the explanation of Configuration, Secrets 
 
 For a person-owned installation, open **Marketplace**, select the approved Agent release and choose **Install Agent**. To review an existing installation, open **Marketplace → Installed Agents → Update Configuration** for the same Agent instance. Confirm the selected organization, Agent version and **Instance ID**, the identifier of this particular installed copy of the Agent.
 
-A **Service Account** is the identity a backend application uses to call NovaOS. For a backend installation, follow [Prepare the backend caller and installation with a Service Account](service-account-handover.md). The delivery team prepares the installation for that identity and provides the supported configuration route. Keep backend credentials and tokens on the server.
+A **Service Account** is the identity a backend application uses to call NovaOS. For a backend installation, follow [Application callers and installations](application-integration.md). The delivery team prepares the installation for that identity and provides the supported configuration route. Keep backend credentials and tokens on the server.
 
 Ask the Agent publisher or delivery contact for a configuration handover containing:
 
@@ -48,7 +48,7 @@ Beyond the installation itself, use this **six-scope checklist** to find the rig
 | Direct-provider credentials | For an Agent that explicitly supports a direct provider call, its publisher declares the required secret and permitted provider destination; the authorized installer enters the key in the supported Secrets control. |
 | Backend caller identity and access | Organization administrator prepares the Service Account and permitted resources; backend developer stores its credentials securely and requests the approved execution scopes. |
 
-See [Prepare Models, Connectors and Connections](resource-administration.md) and [Organization Console — Manage Your Organization](organization-console.md) for those shared settings. The roles above describe responsibilities; your delivery contact should identify the actual owner for your deployment.
+See [Resource access checks](studio-knowledge-and-connections.md) and [Identify the organization and page](environment-and-ui.md) for those shared settings. The roles above describe responsibilities; your delivery contact should identify the actual owner for your deployment.
 
 ### Version-specific secret delivery
 

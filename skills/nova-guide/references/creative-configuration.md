@@ -12,7 +12,7 @@ Ask the Agent publisher or model administrator for the supported configuration a
 - **Provider connection or secret:** use the approved connection and protected entry or injection method specified for this Agent. Do not put credentials in prompts, ordinary settings, shared documents or screenshots.
 - **Optional policy:** preserve existing timeout, domain, rate and concurrency settings unless an authorized change is needed. Ask the administrator which controls apply to the actual execution path.
 
-Obtain the exact supported model values and confirm that the intended caller can use them. Do not assume a blank field supplies a working default or that a similarly named model has the required output capability. See [Prepare Models, Connectors and Connections](resource-administration.md).
+Obtain the exact supported model values and confirm that the intended caller can use them. Do not assume a blank field supplies a working default or that a similarly named model has the required output capability. See [Resource access checks](studio-knowledge-and-connections.md).
 
 ## Save and verify
 
@@ -31,4 +31,4 @@ A working text result does not verify image generation or display. Saving config
 - **Access or model error:** ask the administrator to check model availability, connection and intended caller permissions. Change credentials only through the owner's supported procedure.
 - **Text works but the image does not:** inspect the image operation and its output separately. Provide support with the operation, time, run reference and redacted message, without credentials.
 
-Continue with [Agent Version Management](release-and-version-management.md) or [Diagnose Runs and Logs](run-diagnostics.md) when needed.
+Continue with [Check the installed version](maintenance.md) or [Diagnose a run](operations-and-troubleshooting.md) when needed.

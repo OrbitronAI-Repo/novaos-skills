@@ -23,7 +23,7 @@ local example. Hosted services and publishing require separate access.
 12. [Finish with a delivery record](#finish-with-a-delivery-record)
 
 Keep [the example file guide](examples.md) open for the downloadable Python
-files and Studio JSON. Use the links below for the full capability procedures,
+files. Use the links below for the full capability procedures,
 not only their introductory summaries.
 
 ## Choose the task and implementation
@@ -87,7 +87,7 @@ novaos-cli init --name example-agent --publisher "PUBLISHER_SLUG" --lang python
 `PUBLISHER_SLUG` is a placeholder, not a publishing identity supplied by this
 package. Obtain the authorized Publisher before hosted publication. A locally
 created directory does not establish Publisher association or permission; use
-[Publisher access](publisher-access.md) if that prerequisite is missing.
+[the publication prerequisites](deployment-workflow.md) and ask the Publisher owner to confirm your association and permission to submit.
 
 Inspect the generated server, dependencies, manifest and runtime entrypoint.
 Confirm Agent name, release version, `protocol: "A2A"` and skill IDs. Preserve
@@ -402,6 +402,6 @@ recovery are different checks.
 
 A useful first delivery has one working task, one meaningful negative case and
 a repeatable saved-result check. Give the recipient the entry, access route,
-sample, expected result and support path using [the handover guide](learning-and-delivery-handover.md).
+sample, expected result and support path using [Deliver and verify an Agent](journey-deliver-and-use.md).
 This chapter is based on the user manual's current A2A learning path; check current
 public SDK and CLI guidance before adapting it to another release.

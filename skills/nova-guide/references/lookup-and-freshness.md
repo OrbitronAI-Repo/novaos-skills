@@ -35,10 +35,6 @@ that a live source was fetched or that every sentence appears at that URL.
 Search is deterministic English keyword/alias matching, not semantic search.
 `score` is a ranking weight, not confidence or evidence quality.
 
-## Invocation version check
-
-Before task lookup in each independent invocation, run `python3 scripts/update_skill.py check --installed . --startup` from the skill directory. The [source configuration and status guide](../README.md#check-the-version-on-each-use) explains the installed and latest version fields, private provider configuration, five-second online budget and unavailable-source behavior. Reuse the result within that invocation. A newer version is a notification; local files are replaced only through the separate reviewed update procedure.
-
 ## Preserve version and source boundaries
 
 This package targets SDK 2.x/A2A. Requests with a different `--sdk-major` return

@@ -8,7 +8,7 @@ Prepare a resource once, then select it in the corresponding [Studio module](stu
 
 ## Agree the resource handoff
 
-When this workflow uses NovaOS-governed resources, an organization Owner or Tenant admin prepares the permitted resources in **Org Console → Manage**: **LLM Overrides**, **Data Connectors** and **Connections**, as applicable. Platform deployment and catalog approval belong to the separately authorized platform operator. A catalog entry is not the organization's connector authorization record or an authenticated Connection. See [Organization Console — Manage Your Organization](organization-console.md) and [Prepare Models, Connectors and Connections](resource-administration.md).
+When this workflow uses NovaOS-governed resources, an organization Owner or Tenant admin prepares the permitted resources in **Org Console → Manage**: **LLM Overrides**, **Data Connectors** and **Connections**, as applicable. Platform deployment and catalog approval belong to the separately authorized platform operator. A catalog entry is not the organization's connector authorization record or an authenticated Connection.
 
 Keep the configured organization, resource identifiers and intended user or Agent with the handoff. Reopen the saved configuration, then perform one small permitted read through the workflow and inspect its actual result. Organization management rights do not themselves grant Studio editing rights or every downstream permission. Studio-specific provider credentials and external MCP setup below remain separate; configuring them does not automatically configure an SDK runtime.
 
@@ -30,7 +30,7 @@ Check the filename, chunk count and status. Reopen the library after processing.
 
 ### Step 4 — Test retrieval and the answer
 
-Open [Grounded Library Answers](examples.md), select this Knowledge Base in **Search Library**, and run the borrowing question. Inspect **Answer → Output** and compare the returned quotation with the source.
+Use a prepared [known-document exercise](journey-known-document.md). Select its approved collection and compare the retrieved passage and answer with the supplied source.
 
 **Expected result:** A processed source, a retrieved passage and an answer that matches that passage. Upload success alone does not demonstrate retrieval or answer correctness. Continue with the full worked example for the reference-code question, unsupported-question branch and downloadable workflow.
 

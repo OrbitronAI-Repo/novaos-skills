@@ -1,68 +1,15 @@
-# Use the bundled workflow, Agent and tool examples
+# Use the bundled Python Agent and tool examples
 
-Choose one example below. The Studio file uses the manual's native export shape;
+Choose a Python example below. The examples use the SDK 2.x / A2A interface and fictional data.
 the Python examples use the SDK 2.x / A2A interface. Each starts with fictional
 data. No account, organization, workstation address or credential is supplied.
 
 | Goal | Files | Needs |
 |---|---|---|
-| Import a grounded-answer workflow | [Workflow JSON](studio-library-workflow.json), [fictional source](studio-library-source.md) | Studio access, an enabled model and a searchable Knowledge collection |
 | Build a greeting Agent | [Greeting server](example_agent.py), [manifest](example_agent.manifest.json), [caller](example_client.py) | Python 3.12+, compatible SDK, FastAPI and Uvicorn |
 | Return a structured policy decision | [Policy server](example_policy_agent.py), [manifest](example_policy_agent.manifest.json), [caller](example_client.py) | Same Python environment; no model or platform account for local practice |
 | Reuse a tool pattern | [Tool helpers](example_tool_helpers.py) | A hosted execution context and each tool's authorized service |
 | Check a workflow graph before importing | [Graph checker](../scripts/check_workflow.py) | Python 3, standard library only |
-
-## Studio: import the real workflow shape
-
-The JSON has an outer `version` and `state`. Inside `state`, `blocks` holds the
-nodes, `edges` connects their identifiers, `subBlocks` holds configured fields,
-and `outputs` describes results. This is a native export example, not a formal
-schema covering every Studio release. Preserve the envelope for native JSON
-Import. Use the supported native import for this exercise.
-
-The graph contains ten blocks and nine edges:
-
-```text
-Start -> Check Question -> Valid Question
-                            | yes -> Search Library -> Draft Answer
-                            |                          -> Check Citation
-                            |                          -> Supported Answer
-                            |                             | yes -> Answer
-                            |                             | no  -> Needs Review
-                            | no  -> Fix Input
-```
-
-1. Start with the [Studio prerequisites](studio-first-workflow.md). You do not
-   need the Python SDK for this route. Upload the fictional Markdown source to
-   an approved tutorial collection and verify that processing and retrieval work.
-2. From the skill root, optionally run the read-only graph check:
-   `python3 scripts/check_workflow.py references/studio-library-workflow.json`.
-   Expect `valid: true`, `blocks: 10`, `edges: 9`. This checks graph identifiers,
-   not Studio compatibility, model availability or execution.
-3. Choose **Workflows → JSON Import** and select the JSON. Give the imported copy
-   a distinct name. Reopen it and compare the ten block names and nine edges.
-4. In **Search Library**, select your collection, keep Search and three results.
-   In **Draft Answer**, choose your enabled model and supply a protected saved
-   credential only if its mode requires one. Both resource selections are empty
-   in the distributed file. Keep conversation memory off for this exercise.
-5. In Start, enter `How long can I borrow a book?`. Run and inspect Search Library,
-   Check Citation and Answer. The answer and quotation must contain the source's
-   sentence about 14 days; the source must name the document actually retrieved.
-6. Run the reference-code question, a parking-fee question and blank input
-   separately. Expect the fictional code, `needs_review` without an invented
-   price, and `invalid_input` respectively. A corrected question needs a new run.
-7. Reopen each saved result. If you later add a document, verify that `source`
-   follows the matching passage instead of retaining a fixed filename.
-
-The citation function checks that the quotation occurs in a retrieved passage.
-It does not prove relevance or resolve conflicting sources. If multiple retrieved
-documents contain the same quotation, the example selects the first matching
-passage; that order does not establish which source is authoritative. Compare the
-source and its context before using the answer. Needs Review returns
-text; it does not create a ticket, notify a reviewer or pause for approval.
-If import fails, preserve the error and original file, compare the format with
-an export from your Studio version, and stop before replacing an existing flow.
-Publish and verify the deployed consumer experience as a separate step.
 
 ## Each Python Agent includes its manifest
 
@@ -190,11 +137,8 @@ are complete local servers; the tool helpers are integration fragments.
 
 Adapted from the user manual's Local Quick Start, Build and Call an Agent,
 Borrowing Policy, Tools and Other Agents, and Grounded Library Answers chapters.
-The workflow preserves the manual example's structure with replacement sample
-identifiers and empty resource selections. Dates, source-system links and private
-provenance are outside this package. Use current official documentation when
+The Python examples use fictional inputs.
+Use current official documentation when
 adapting it to a different SDK or Studio release.
 
-Local HTTP execution validates the Python examples separately from structural
-and function checks on the Studio JSON. Live Studio import, model retrieval and
-hosted tool calls require the receiving workspace and remain separate checks.
+Local HTTP execution validates the Python examples. Hosted tool calls require the receiving workspace.

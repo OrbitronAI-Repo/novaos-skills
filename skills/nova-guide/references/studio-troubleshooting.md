@@ -10,7 +10,7 @@ Confirm the address supplied for your organization, signed-in account, selected 
 
 ## Organization management works, but a resource is denied
 
-Confirm the current organization and whether the failure occurs while managing a resource or running the workflow. For NovaOS-governed models and connectors, the organization administrator checks **Manage → LLM Overrides**, **Data Connectors** and **Connections**; a missing platform deployment or approval requires the platform operator. See [Prepare Models, Connectors and Connections](resource-administration.md). Verify the user or Agent that actually makes the failed call and its permitted operation; the configuring administrator's access does not transfer to that caller.
+Confirm the current organization and whether the failure occurs while managing a resource or running the workflow. For NovaOS-governed models and connectors, the organization administrator checks **Manage → LLM Overrides**, **Data Connectors** and **Connections**; a missing platform deployment or approval requires the platform operator. See [Resource access checks](studio-knowledge-and-connections.md). Verify the user or Agent that actually makes the failed call and its permitted operation; the configuring administrator's access does not transfer to that caller.
 
 If support has confirmed the required organization permission but the management page still denies access, sign out, sign in again and reselect the organization. Record the page, time and error if it persists. Re-signing in does not create missing permissions, repair provider credentials or prove that the workflow can execute.
 

@@ -1,0 +1,20 @@
+{
+  "name": "novaos-skills",
+  "interface": {
+    "displayName": "NovaOS Skills"
+  },
+  "plugins": [
+    {
+      "name": "novaos",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

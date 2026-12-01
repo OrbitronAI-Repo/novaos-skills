@@ -23,7 +23,7 @@ Before your first task, obtain [the first-task handover details](user-journeys.m
 
 The builder needs a locally tested Agent, the environment prepared in [Install SDK and CLI](setup-and-compatibility.md), publishing access, an appropriate Publisher and the applicable review process. The consumer needs access to the intended organization and installation. Prepare a small input and a recognizable expected result.
 
-For a backend delivery, complete the [capability and permission preparation in the Service Account guide](service-account-handover.md). Hand over the exact skill, required model ID, tool/resource access and expected result. Match the Agent's installed declarations and configuration with the SA's effective grants and requested token scopes. A greeting-only example does not test model, Knowledge, Memory or tool access.
+For a backend delivery, complete the [Application callers and installations](application-integration.md). Hand over the exact skill, required model ID, tool/resource access and expected result. Match the Agent's installed declarations and configuration with the SA's effective grants and requested token scopes. A greeting-only example does not test model, Knowledge, Memory or tool access.
 
 **Starting input:** An Agent package, intended caller and sample task. **Completion:** The caller retrieves a usable result from the intended installed version.
 
@@ -39,7 +39,7 @@ Choose the distribution mode before publishing:
 
 These modes are distribution choices. Installation ownership and authorization still determine who can execute an Agent. API-only is not an organization-private access policy.
 
-If the builder has no Publisher or publishing access, follow [Publisher access](publisher-access.md) and have the appropriate owner prepare the authorized Publisher association before attempting publication.
+If the builder has no Publisher or publishing access, follow [Publisher and release prerequisites](deployment-workflow.md) and have the appropriate owner prepare the authorized Publisher association before attempting publication.
 
 ## Step 2 — Publish and complete the release review
 
@@ -51,7 +51,7 @@ Follow [Publish and Run](deployment-workflow.md) to validate and publish the pac
 
 For Chat, locate the approved Agent under **Marketplace → Available Agents**, install the intended version, and open **Installed Agents**. Check the organization, Agent name and version before choosing **Open Agent**. Before completing installation, follow the [Agent Installation Configuration guide](installation-configuration.md) for required fields, model selections and secrets, including who provides them and how to obtain and enter each value.
 
-For API-only use, use the approved release and the intended Service Account. An authorized platform administrator can locate the Agent in **Admin → Agent Catalog** and prepare its installation through **the platform operator's authorized management interface**. Use **Org Console → Manage → Service Accounts** only when the required installation controls are available to your organization role. Read back the installation's Instance ID and resolved version for the backend integration. Keep execution credentials on the backend. Follow [Connect Your Application — Service Accounts](service-account-handover.md) for the exact supported contract.
+For API-only use, use the approved release and the intended Service Account. An authorized platform administrator can locate the Agent in **Admin → Agent Catalog** and prepare its installation through **the platform operator's authorized management interface**. Use **Org Console → Manage → Service Accounts** only when the required installation controls are available to your organization role. Read back the installation's Instance ID and resolved version for the backend integration. Keep execution credentials on the backend. Ask the deployment owner for the supported backend API contract.
 
 Before the first task, verify the account's effective permissions and obtain a token that requests the permissions your administrator approved. Running the Agent and using a Gateway model are separate permissions, so confirm the exact model configured in the installed Agent is permitted for the caller. Obtain a new token after changing permissions.
 

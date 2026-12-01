@@ -82,7 +82,7 @@ Complete the browser sign-in using the intended account. Confirm the identity lo
 | Correct saved profile, but login still uses an old address | Inspect flags and `NOVAOS_IAM_URL` through `env show --verbose`; repair the winning override and inspect again |
 | Invalid client or redirect rejected | Confirm the CLI client registration, selected deployment and supported browser callback with the owner; do not substitute a backend client secret |
 | Window opens but login fails or times out | Check that the target and its sign-in service are reachable through the approved network, complete the current browser flow, then verify identity; do not disable certificate checks |
-| Identity is correct but Publisher or organization access is absent | Continue with [account and Publisher scenarios](new-account-journey.md); login success does not grant publication or execution rights |
+| Identity is correct but Publisher or organization access is absent | Ask the organization owner to confirm membership, Publisher association and permission to publish. Verify the selected identity again before submission. |
 
 For the issuer mistake, correct the actual source of the value first, repeat `env show --verbose`, then run `auth login` again. Do not keep retrying the window opened with the old address. Record only a redacted error category and the CLI version for support.
 

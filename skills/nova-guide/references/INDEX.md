@@ -11,7 +11,7 @@ Core chapters contain the full procedure, examples, failure paths and verificati
 steps for their topic. Focused cards provide a quick diagnostic route and link
 back to those chapters; they do not replace the detailed material.
 
-Before hosted actions, [identify the actual environment and page](environment-and-ui.md) and use the [structured page map](ui-page-map.json).
+Before hosted actions, [identify the actual environment and page](environment-and-ui.md).
 
 ## Meet your guide
 
@@ -26,9 +26,9 @@ Before hosted actions, [identify the actual environment and page](environment-an
 - [Review findings and preserve decisions](developer-journey/review-contract.md)
 - [Plan trials and inspect actual results](developer-journey/testing-and-cases.md)
 
-## Complete manual
+## Public chapter directory
 
-Open the [complete chapter directory](manual-guide.md) for all user journeys, Studio modules, SDK and backend guides, organization administration and twenty-eight practice exercises. The [coverage inventory](manual-coverage.json) explains every source page's destination.
+Browse the [public chapter directory](manual-guide.md) or choose a task below.
 
 ## Find your route
 
@@ -39,15 +39,15 @@ reading path. For a term, task or document, use the [lookup instructions](lookup
 
 | I want to… | Start here | Continue when needed |
 |---|---|---|
-| Use an actual workflow or Python example | [Bundled examples](examples.md) | Native Studio JSON, local Agent servers, caller and tool fragments |
+| Use an actual workflow or Python example | [Bundled examples](examples.md) | Local Python servers, a caller and tool examples |
 | Build a visual Studio workflow | [First Studio workflow](studio-first-workflow.md) | [Editor and recovery](studio-editor-and-recovery.md), then [publish and deliver](studio-publish-and-deliver.md) |
 | Build a Python Agent | [Setup and compatibility](setup-and-compatibility.md), then [build an Agent](build-an-agent.md) | [Interfaces and results](interfaces-and-results.md), then [deployment](deployment-workflow.md) for hosted delivery |
 | Understand a term | [Glossary](glossary.md) | Follow its related reading; use [concepts](concepts.md) for the overall model |
 | Check a returned file or find a saved answer | [Interfaces and results](interfaces-and-results.md) | Compare file contents, required output fields and the same saved request |
 | Connect a tool or a specialist Agent | [Tools and human decisions](tools-and-approval.md) | Inspect the tool contract and follow both child and parent results |
-| Hand a first task to a new user | [Training and delivery handover](learning-and-delivery-handover.md) | Supply the entry, sign-in context, sample, expected output and retrieval steps |
+| Hand a first task to a new user | [Deliver and verify an Agent](journey-deliver-and-use.md) | Supply the entry, sign-in context, sample, expected output and retrieval steps |
 | Resolve a specific symptom | [Focused knowledge cards](#focused-knowledge-cards) | Read the linked procedure and prerequisites for the affected route |
-| Resolve account or publication access | [Account and Publisher scenarios](#account-and-publisher-scenario-cards) | Verify the actual identity, permissions and saved result |
+| Resolve account or publication access | [First access](journey-first-access.md) or [publication prerequisites](deployment-workflow.md) | Verify the actual identity, permissions and saved result |
 
 Studio can call an installed code Agent, but the two authoring routes do not
 require one another. Select pages by the task and follow their prerequisites.
@@ -59,7 +59,6 @@ The knowledge pages are in `references/`.
 - [Concepts for building and using Agents](concepts.md)
 - [Terminology](glossary.md)
 - [Learn from one task to a hosted result](learning-path.md)
-- [Manual topics and further reading](source-map.md)
 
 ## Setup and compatibility
 
@@ -79,32 +78,20 @@ The knowledge pages are in `references/`.
 - [Fill installation settings, Secrets and policy](installation-configuration.md)
 - [Build with models, document knowledge and memory](knowledge-and-models.md)
 - [Use capabilities and handle a human decision](tools-and-approval.md)
-- [Train users and prepare a delivery handover](learning-and-delivery-handover.md)
 
-## Account and Publisher scenario cards
+## Caller access
 
-- [New account journey and synthetic scenario set](new-account-journey.md)
-- [Account, membership and role scenarios](account-access.md)
-- [Publisher and publication scenarios](publisher-access.md)
-- [Release, installation and caller access scenarios](release-and-caller-access.md)
-- [Onboard people and manage organization access](organization-access.md)
-- [Hand over a backend Service Account](service-account-handover.md)
 - [Prepare the caller and its permissions](authentication.md)
 
 ## Operations and results
 
-- [Review spending, limits and audit history](costs-limits-and-audit.md)
 - [Diagnose a run and restore service](operations-and-troubleshooting.md)
-- [Compare an approved release with the installed version](release-and-version-management.md)
 - [Evaluate a saved Agent answer](evaluation.md)
 - [Maintain credentials, connections and installed versions](maintenance.md)
 - [Check delivery and recover an incomplete request](verification-and-recovery.md)
 
 ## Focused knowledge cards
 
-- [Recover credentials and connected operations](connection-and-credential-lifecycle.md)
-- [Investigate cost, budgets and throttling](usage-budget-rate-triage.md)
 - [Validate retrieval and a source-backed answer](knowledge-ingestion-and-answer-validation.md)
 - [Continue a pending human decision](approval-decision-and-continuation.md)
 - [Validate the first Studio workflow](studio-first-workflow-validation.md)
-- [Correlate runs, logs and audit records](run-diagnostics.md)

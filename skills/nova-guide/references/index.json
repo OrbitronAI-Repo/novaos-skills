@@ -6,7 +6,7 @@
       "macOS"
     ]
   },
-  "package_version": "1.0.0",
+  "package_version": "1.0.1",
   "records": [
     {
       "aliases": [
@@ -174,12 +174,12 @@
         "Knowledge index",
         "Meet your guide",
         "Guided Agent development",
-        "Complete manual",
+        "Public chapter directory",
         "Find your route",
         "Concepts and orientation",
         "Setup and compatibility",
         "Build and deliver",
-        "Account and Publisher scenario cards",
+        "Caller access",
         "Operations and results",
         "Focused knowledge cards"
       ],
@@ -558,7 +558,7 @@
       "source_ids": [
         "skill-repository"
       ],
-      "summary": "NovaOS can be supplied through different deployments and interface versions. Start from the location and purpose the user provides, then orient yourself using the page that actually appears. The labels below are clues, not a promised naviga",
+      "summary": "Start from the supplied entry, visible controls and selected organization. Use the table below to match the page to the task.",
       "title": "Adapt to the environment and current interface"
     },
     {
@@ -582,8 +582,7 @@
     },
     {
       "aliases": [
-        "Use the bundled workflow, Agent and tool examples",
-        "Studio: import the real workflow shape",
+        "Use the bundled Python Agent and tool examples",
         "Each Python Agent includes its manifest",
         "Python: prepare an isolated local example",
         "Reuse the tool helpers deliberately",
@@ -597,8 +596,8 @@
       "source_ids": [
         "skill-repository"
       ],
-      "summary": "Choose one example below. The Studio file uses the manual's native export shape;",
-      "title": "Use the bundled workflow, Agent and tool examples"
+      "summary": "Choose a Python example below. The examples use the SDK 2.x / A2A interface and fictional data.",
+      "title": "Use the bundled Python Agent and tool examples"
     },
     {
       "aliases": [
@@ -868,7 +867,6 @@
         "Retrieve a fact from a selected collection",
         "Use GraphRAG only where it is configured",
         "Select Memory scope, permissions and lifetime",
-        "Verify exact content and stored ID; reject partial results before relying on them.",
         "Diagnose the missing layer"
       ],
       "id": "document.references.knowledge-and-models",
@@ -922,7 +920,6 @@
       "aliases": [
         "Find knowledge and verify freshness",
         "Choose what to read",
-        "Invocation version check",
         "Preserve version and source boundaries",
         "Keep the package consistent",
         "Search by a concrete symptom"
@@ -966,10 +963,9 @@
         "User journeys",
         "Studio",
         "SDK and delivery",
-        "Administration",
         "Architecture, integration and practice",
         "Focused cards and terminology",
-        "Complete source page tree",
+        "Public reading paths",
         "Freshness and source boundaries"
       ],
       "id": "document.references.manual-guide",
@@ -1224,7 +1220,7 @@
       "source_ids": [
         "skill-repository"
       ],
-      "summary": "name: nova-guide",
+      "summary": "Nova Guide helps people use NovaOS across product learning, Studio, Agent development, access and operations. An Agent accepts a task and returns a result; this skill is guidance, not a running Agent or a grant of access. The deployment ins",
       "title": "Nova Guide"
     },
     {
@@ -1233,8 +1229,7 @@
         "Meet Nova",
         "Develop an Agent progressively",
         "Update the skill",
-        "Match the user's cloud interface",
-        "Recover from an interrupted replacement"
+        "Match the user's cloud interface"
       ],
       "id": "document.updating",
       "kind": "document",
@@ -1244,7 +1239,7 @@
       "source_ids": [
         "skill-repository"
       ],
-      "summary": "For the full chapter-by-chapter reading route, open the [complete user manual](references/manual-guide.md). Its [linked source tree](references/manual-guide.md#complete-source-page-tree) includes all seventy-nine source pages, including nes",
+      "summary": "Use the [public chapter directory](references/manual-guide.md) to browse the chapters included in this package. For publication, start with [Publish a version and install it for its caller](references/deployment-workflow.md).",
       "title": "Nova Guide: learn, build and use NovaOS"
     },
     {
@@ -1582,6 +1577,51 @@
       ],
       "summary": "Check the supported workstation and local tool prerequisites before installation or deployment.",
       "title": "Check the environment before setup or deployment"
+    },
+    {
+      "aliases": [
+        "publish",
+        "deploy",
+        "release",
+        "Marketplace",
+        "install Agent",
+        "publish an Agent to Marketplace",
+        "Marketplace deployment"
+      ],
+      "id": "task.publish-install",
+      "kind": "task",
+      "read": [
+        "references/deployment-workflow.md",
+        "references/installation-configuration.md",
+        "references/journey-deliver-and-use.md"
+      ],
+      "source_ids": [
+        "sdk-docs",
+        "cli-repository"
+      ],
+      "summary": "Check your authorized Publisher, submit the tested version, follow review, install the release for the intended caller, and verify a saved result.",
+      "title": "Publish an Agent and install it from Marketplace"
+    },
+    {
+      "aliases": [
+        "Publisher",
+        "no publisher",
+        "publisher missing",
+        "publisher not linked",
+        "cannot publish",
+        "publication denied"
+      ],
+      "id": "task.publisher-access",
+      "kind": "task",
+      "read": [
+        "references/cli-environment-and-login.md",
+        "references/deployment-workflow.md"
+      ],
+      "source_ids": [
+        "skill-repository"
+      ],
+      "summary": "Check the CLI identity and selected organization and ask the Publisher owner to verify your association and right to submit.",
+      "title": "Verify Publisher association and publishing permission"
     },
     {
       "aliases": [
@@ -2140,27 +2180,27 @@
   "source_hashes": [
     {
       "path": "README.md",
-      "sha256": "a8ea1363589bc17167620a2a727b966a554158f04046875fda22d820e8b91f40"
+      "sha256": "aa4e89128ac7c1b06c8851b90f97d197b1c48eb56bd4bf14d97d241cf6837c1d"
     },
     {
       "path": "SKILL.md",
-      "sha256": "63273643338ec785ba630463059196dac8d730bd604928acbdcc8b7fa90bbbc9"
+      "sha256": "dd98c0ea0013942049ba2a70e15401b4948d71b3e04caf40776bbc6900135e10"
     },
     {
       "path": "USER-GUIDE.md",
-      "sha256": "2428030d9617448635c33650aeb801a6666b3cb430795d44b3dd9a0f8517d1c6"
+      "sha256": "b92cee3e0d200854afd83087cf0a374222980f635be3d7dc99ee533449ae17e5"
     },
     {
       "path": "references/INDEX.md",
-      "sha256": "f44c4271d16acdeccd17fa6bd82f296fda659437dfd1bebb181012665025e39e"
+      "sha256": "a32d8bbce278f2c4e1108c4577f753fe2a34b5a15bea11a0458f3b6a7a07abb3"
     },
     {
       "path": "references/agent-collaboration.md",
-      "sha256": "099fc9b32f27f7bf3afdb1cfd5dda178a0a327c50950273fcb2d99a5d16c2de0"
+      "sha256": "24cda6cc8b1004ba2a56f014f2b840c02de651efe330845cdd21261802b783ba"
     },
     {
       "path": "references/application-integration.md",
-      "sha256": "1474f755ba7e81dbdc48e40afe4cc2a7d6c9c138d8183de1abe5f60cb6fa9a07"
+      "sha256": "c5c73dff1acdc02d731f3f7bd8e7f8b3f3e7de62cb629bd15367b6c76221e591"
     },
     {
       "path": "references/approval-decision-and-continuation.md",
@@ -2168,7 +2208,7 @@
     },
     {
       "path": "references/architecture-overview.md",
-      "sha256": "587c875db2429b884cd01be80641b6b5c6fede51d25c01a535fd3722baa717b4"
+      "sha256": "abd8b8fe88608f126c978d62e8e51d6045c7638fb8fece78ac19dfa8a2b6c2d7"
     },
     {
       "path": "references/authentication.md",
@@ -2176,11 +2216,11 @@
     },
     {
       "path": "references/build-an-agent.md",
-      "sha256": "38b56f2d5860766c0c0106f2a9dad950f37eb5ae0f281d188d045c57495d9c6c"
+      "sha256": "0be980313509c613791a8297c547132033f8f0e3e3ababc27b3ecb6d65b5fa7a"
     },
     {
       "path": "references/cli-environment-and-login.md",
-      "sha256": "5e50f428a54e1ad5eca4fe34f246ab152bb7c16b2dca3b28b32fe3d7090e99de"
+      "sha256": "1ea7c005ff5f6e674a3f8399e466fec4b1f2db20afb16733c5a928383d18ae68"
     },
     {
       "path": "references/company-and-product.md",
@@ -2192,15 +2232,15 @@
     },
     {
       "path": "references/creative-configuration.md",
-      "sha256": "d773902eef276dacb5941b13a66864ade8c78412efb27b2bfafc2e7f3d249834"
+      "sha256": "4196cea30b3e6bf8a4e539edc583b71ef682fb2306d140df1b9f754cd3e311e9"
     },
     {
       "path": "references/deployment-workflow.md",
-      "sha256": "394a1d1eec05dd65702a26c5cffd05c3e939d5c4c15e04d35b5ee392434df31e"
+      "sha256": "9e283fdaddf6c6fc58bf8da4d8b461592cdd65ff00ea09fb4c602ace114615c6"
     },
     {
       "path": "references/developer-journey/capability-selection.md",
-      "sha256": "d20abe8210b01924e77c4b8046d69b8179bff0328c0726846e124f41492b6529"
+      "sha256": "09f8c563c1009951a704c409d129ffd4c528c2e083b846b7e9222cb3f0fee22e"
     },
     {
       "path": "references/developer-journey/manifest-guide.md",
@@ -2224,7 +2264,7 @@
     },
     {
       "path": "references/environment-and-ui.md",
-      "sha256": "79fbb8a0e8c6d3993558c6c2623bcca3786031850873ddbd1120f66e091cbc75"
+      "sha256": "55aa3475e10d313178165e50a140e81cf60ec915a5bfef8d1a2d4584b3b84e5c"
     },
     {
       "path": "references/evaluation.md",
@@ -2248,11 +2288,11 @@
     },
     {
       "path": "references/examples.md",
-      "sha256": "511ecb81c59bfee8d85ae7a1b300a795da2a62787f104f965221ee1ec69433c1"
+      "sha256": "8ddc3c1b564067d3ad962c0a69efb23eb5dca0b52942cbc515a98d811f8bbce7"
     },
     {
       "path": "references/glossary.md",
-      "sha256": "0e49466f094668f238f7c2256e126a63b7b3fa97918a973e1c19e7a9795fd615"
+      "sha256": "610cac4eb8f951804ec5548d475b5c956d585f6d9334a03ba0d54e849af19a34"
     },
     {
       "path": "references/historical-compatibility.md",
@@ -2260,7 +2300,7 @@
     },
     {
       "path": "references/installation-configuration.md",
-      "sha256": "85e20aeb1ba852a2612632e9893851d6332302556f81ee29ed63cbd89f910e7b"
+      "sha256": "4a86e4e0a38a23b4018e1baeeb1afdf4bc3c9a4676f9445357fc99227e1c9feb"
     },
     {
       "path": "references/interfaces-and-results.md",
@@ -2268,27 +2308,27 @@
     },
     {
       "path": "references/journey-deliver-and-use.md",
-      "sha256": "95bec6bc132289655c408a4dd1af5a9c1fa8918323e381249cbbaaead6480e62"
+      "sha256": "9d11cc067ab30be61168b43491fa757b993ebbcc2bae55ca3956f2f4e9c7e312"
     },
     {
       "path": "references/journey-external-research.md",
-      "sha256": "c2f060ac0529ace49d38aa828972a835af0acf680046a58576ca60d28206af51"
+      "sha256": "4a1af659966ed30c5cd73a14ef3ba7ce7f3bfabc65cfde7d5337bb2f3b44a31c"
     },
     {
       "path": "references/journey-first-access.md",
-      "sha256": "2e01dc6e991ca29c8a62d0f66cad59fe50abdd0ecf19bbd57fc7d1fb8c59d270"
+      "sha256": "5259724d98f42a2a1a36578eae19a71bcffc8057ee61ae4d77d2a2fb7ffa0825"
     },
     {
       "path": "references/journey-known-document.md",
-      "sha256": "0d9a0fb7faa1d3fa5898c9bfd78c77c94801fbe4ad99cf3a1d5eb132ee243746"
+      "sha256": "3a95360990fc9d42d4d32645ede03535009308fdf45ee1f8334fd1829e8fc814"
     },
     {
       "path": "references/journey-reopen-result.md",
-      "sha256": "3b28f71daf59ef345ac9e1fadea786b92c4c3aaf712b8169f74a03f97477f9a8"
+      "sha256": "be1d241f8009cf0cdbe39b242c1c31a9d49e77e2dda9cd47882e8caa97617610"
     },
     {
       "path": "references/journey-review-before-action.md",
-      "sha256": "70b39f2a898aeeea469862e8b92d110b639f7d3968076ed5effb2e3a8c9b1cbe"
+      "sha256": "a6aaa79977e21fa6617b8a0e203631725688fe0c9ced4ccccd5baedfd5bb2004"
     },
     {
       "path": "references/knowledge-and-models.md",
@@ -2300,7 +2340,7 @@
     },
     {
       "path": "references/knowledge-map.md",
-      "sha256": "f604d403dec7ae5c12cde2ccc40e31948a80777284fac0d7ce6ee5f4f132548a"
+      "sha256": "f9ba024a35a548a1671678f7066b7d3c9763918fca5223e4445a3b824123c1ed"
     },
     {
       "path": "references/learning-path.md",
@@ -2308,7 +2348,7 @@
     },
     {
       "path": "references/lookup-and-freshness.md",
-      "sha256": "db57bf4dd3bec5a7214b8cbdf4d72cab9a573987053bb053c29fac264800d346"
+      "sha256": "766702fe198d1a9d4972e8b5d27b4b826e763b23f162449753b47df3726e2929"
     },
     {
       "path": "references/maintenance.md",
@@ -2316,7 +2356,7 @@
     },
     {
       "path": "references/manual-guide.md",
-      "sha256": "fa3c975cb888f78e74d60ba014eaebf518964fd709ad4cf4a9338fd290a3e863"
+      "sha256": "33150551b64e962dcbf5421bcebd748c65cb91d25813fa2c1adbf4439cbc008b"
     },
     {
       "path": "references/microsoft-connection.md",
@@ -2332,7 +2372,7 @@
     },
     {
       "path": "references/practice-journeys.md",
-      "sha256": "f337dd35ae6a430e3b9a03e465e951d3886058b72ffc1a692d75532d5079caa5"
+      "sha256": "bdc609fb4e83014db7cf972fd03426194dd881abf8a1f9256839f37ed281176b"
     },
     {
       "path": "references/setup-and-compatibility.md",
@@ -2352,23 +2392,23 @@
     },
     {
       "path": "references/studio-first-workflow.md",
-      "sha256": "2b030a93a63e831a7e17d289d23094bd68855b5394db4a7f2d171673b3f00f82"
+      "sha256": "af900bb62f875477b58722f35551b4c725e4707bb67d36c21a192523db3c389d"
     },
     {
       "path": "references/studio-knowledge-and-connections.md",
-      "sha256": "7cc0d452267bfb60fa12bb15e5ac900008d1470623dea0cd2d704d70d5b6cbc2"
+      "sha256": "916284890671f43c95016a601dac308f31e1dfe60b9e3795f3e0987787cff092"
     },
     {
       "path": "references/studio-modules.md",
-      "sha256": "cc0dbae1a5330a00e309b5f3583ea2710eb644ad9c15d3d1c7bc435b53a9dc27"
+      "sha256": "243dd5acb170331cc84da3d227add17919fddb6fd8b083c98371e2a981c70eda"
     },
     {
       "path": "references/studio-publish-and-deliver.md",
-      "sha256": "9869a45d4b97fa997931e2d9f7ecdf363a75c174e7011a4afcbc4de90bbab021"
+      "sha256": "501aa45ada63553747fa5fed3f5cf7c72cbb8b6f790c796b87bcd317987e57c5"
     },
     {
       "path": "references/studio-troubleshooting.md",
-      "sha256": "9bbe8a18a4fb210752a6d3ae40d4c39ea23a6f57008bb1ad1a81b5f1a640197a"
+      "sha256": "2598883c837fc4e8fdbb2c413f92c470f55498563b499bb8a0abafc9561cc2ac"
     },
     {
       "path": "references/task-guide.md",
@@ -2380,7 +2420,7 @@
     },
     {
       "path": "references/user-journeys.md",
-      "sha256": "c333a3545add2f0b00b6595ba506d0ed39785bc65a59cebfa1e5d040ea41f76d"
+      "sha256": "80f27e3fe20461591444005ef610ee762077959be793135db869b66b89e4b765"
     },
     {
       "path": "references/verification-and-recovery.md",

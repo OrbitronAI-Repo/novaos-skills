@@ -16,7 +16,7 @@ Ask the colleague or team delivering your Agent or application to fill in these 
 
 **Your first task:**
 
-1. Open the supplied entry and follow its sign-in instructions. Use [Sign In and Choose Your Organization](sign-in-and-organization.md) only if this entry uses NovaOS sign-in; a business application may use its own login.
+1. Open the supplied entry and follow its sign-in instructions. Use [Sign-in and caller identity](authentication.md) only if this entry uses NovaOS sign-in; a business application may use its own login.
 2. Confirm the account and organization using the supplied instructions before submitting work.
 3. Submit the supplied sample and compare the answer or saved record with its expected facts and fields.
 4. Follow the supplied retrieval steps. If this entry does not retain results, follow its instructions for keeping your output; saving a separate copy does not establish that the entry retained it.
@@ -30,28 +30,28 @@ For a business application, continue with **Steps 3–5** below. **Administrator
 
 Help a colleague sign in, enter the intended application in the correct organization, complete one permitted task and reopen its result. **Administrators and the application owner** prepare Steps 1–2; **the user** follows Steps 3–5 with the supplied access. The handover team completes the approved access check in Step 6.
 
-This journey connects [organization and user onboarding](organization-onboarding.md) with [application setup and integration](application-integration.md). It is a handover procedure; complete each result check in your assigned application.
+This journey explains first access. Use [application integration](application-integration.md) when an application backend also calls NovaOS.
 
 ## Before you begin
 
 The application owner supplies the exact application entry, sign-in route, intended organization, approved business role and a small task with an expected result. The administrator confirms that the organization exists and that the person's account can use the supported login route. Prepare the application's backend caller separately where required.
 
-**If you need access:** ask the colleague or team who gave you the task to provide the exact application entry, sign-in instructions, organization, approved business role, one small sample task with its expected result, and a support contact. Once access is prepared, start at Step 3; use [Sign In and Choose Your Organization](sign-in-and-organization.md) when your supplied route uses NovaOS sign-in.
+**If you need access:** ask the colleague or team who gave you the task to provide the exact application entry, sign-in instructions, organization, approved business role, one small sample task with its expected result, and a support contact. Once access is prepared, start at Step 3; use [Sign-in and caller identity](authentication.md) when your supplied route uses NovaOS sign-in.
 An application user does not need administration or publishing access solely to use the application. Organization roles, global roles, application permissions and backend credentials serve different purposes.
 
 ## Step 1 — Confirm the application, organization and account route
 
 Start with [Application Setup, User Access and Integration](application-integration.md). Confirm whether the person uses NovaOS sign-in or the application's own sign-in.
 
-For NovaOS sign-in, check the exact account email and organization. If company SSO is needed, use the existing approved connection or complete [Enterprise SSO setup](enterprise-sso.md) with the platform contact. A newly invited address needs a supported sign-in route as well as membership.
+For NovaOS sign-in, confirm the intended account and organization. Ask company IT or the platform contact to prepare any required SSO connection before first use.
 
 If the application uses its own accounts, its owner provides that account-creation and login procedure. Creating a NovaOS Service Account does not create these human accounts.
 
 ## Step 2 — Prepare membership and the required application access
 
-For an existing NovaOS account, follow [User Onboarding](user-onboarding.md). The platform administrator checks **Organizations → Members** and **User management → Users**. An organization Owner or Tenant admin maintains eligible members through **Org Console → Manage → Members**.
+For an existing account, ask the authorized administrator to verify membership in the intended organization and the role required for the application.
 
-For a new account, agree the supported invitation, approved self-registration or administrator-assisted route before making changes. Follow [the invitation procedure](developer-invitations.md) only when its full access grant is appropriate.
+For a new account, ask the administrator which enrollment route is supported and confirm the full scope of any invitation before it is sent.
 
 Before sending an invitation, ask the authorized administrator to confirm all access that the action may grant, and obtain approval for that complete scope. If it is not approved, use the administrator's supported alternative. Inspect the saved invitation and effective organization and platform roles immediately after sending, then again after acceptance, cancellation or membership changes. Withdraw any out-of-scope grant through the supported procedure. An invitation status alone does not establish effective access.
 
@@ -61,7 +61,7 @@ The application owner confirms the user's business permissions and the supported
 
 The recipient uses their own session and the exact invited account. Where an invitation applies, complete its displayed acceptance steps and confirm the resulting membership. An invitation verification code is separate from an application login session.
 
-Follow [Sign In and Choose Your Organization](sign-in-and-organization.md) for NovaOS sign-in. Use email-code login only when that route is actually offered and approved. If no supported route works, provide the account and displayed error to the platform contact before continuing.
+Follow [Sign-in and caller identity](authentication.md) for NovaOS sign-in. Use email-code login only when that route is actually offered and approved. If no supported route works, provide the account and displayed error to the platform contact before continuing.
 
 ## Step 4 — Open the application and verify its organization
 

@@ -14,14 +14,14 @@ Two preparations must meet in the same application: a person must be allowed to 
 | Uses its own sign-in and calls NovaOS from its backend | The application owner creates or invites users through that application's supported procedure and assigns its business permissions. | Follow the backend Service Account guide. An SA does not create human accounts or provide their login session. |
 | Uses company SSO through NovaOS | Company IT and the platform contact prepare the approved company connection; then complete the NovaOS/application access path above. | Prepare the actual caller separately. Company authentication does not grant an Agent installation to a backend. |
 
-Company SSO setup and an application using NovaOS sign-in are different connections. The [Enterprise SSO guide](enterprise-sso.md) covers the company's identity provider. Confirm application registration, its approved return address and organization handling with the application owner before directing users to it.
+Company SSO and an application using NovaOS sign-in are separate connections. Ask company IT to confirm the approved identity provider. Ask the application owner to confirm registration, the return address and organization handling.
 
 ### Follow one application through six handovers
 
 1. **Agree the application and organization.** The application owner supplies the entry URL, sign-in route, intended organization, business role and one small task with an expected result. Confirm whether users enter from NovaOS or from the application's own address. If the entry or role-assignment control is unavailable, obtain the supported procedure for that deployment before inviting users.
-2. **Prepare the organization and sign-in.** Reuse the correct organization or follow [Organization Onboarding](organization-onboarding.md). Configure company SSO only if required. The administrator confirms the account's supported sign-in route; selecting a provider or enabling registration is not a completed login.
-3. **Prepare the person.** Follow [User Onboarding](user-onboarding.md) for an existing account. For a new account, agree the supported invitation, approved self-registration or administrator-assisted route first. Confirm delivery and acceptance where relevant. Review organization, global and application permissions separately; an ordinary application user does not automatically need Developer access. Review the invitation guide's additional-access behavior before sending.
-4. **Prepare the actual caller.** If the application uses a backend SA, follow [Connect Your Application with a Service Account](service-account-handover.md) through the intended account, installation and a retrieved result. The backend owner checks its deployed configuration. If the integration uses the person's identity, confirm its supported user-authenticated route and resource access with the application owner.
+2. **Prepare the organization and sign-in.** Ask the administrator to confirm the intended organization and supported sign-in route. Verify that the user can sign in.
+3. **Prepare the person.** Follow [First access](journey-first-access.md) for an existing account. For a new account, agree the supported invitation, approved self-registration or administrator-assisted route first. Confirm delivery and acceptance where relevant. Review organization, global and application permissions separately; an ordinary application user does not automatically need Developer access. Confirm the full invitation scope before sending.
+4. **Prepare the actual caller.** For a backend, confirm its own Service Account, installation and permitted operation, then retrieve a result under that identity. For a user-authenticated integration, verify the supported route and the person’s access with the application owner.
 5. **Enter the real application.** The intended user follows [Get access and use your application](user-journeys.md), signs in in their own session and opens the supplied application entry. Check the organization again inside the application. An organization selected in the Portal does not establish that the application received the same context.
 6. **Complete and reopen one task.** Submit the agreed input from the application itself, inspect its useful result and reopen the same saved request or conversation. Have the application owner verify one approved out-of-scope case. For backend execution, correlate the application request with the intended organization's SA-owned installation and run.
 
@@ -38,7 +38,7 @@ Company SSO setup and an application using NovaOS sign-in are different connecti
 | A streaming conversation fails | Retain the redacted error and task context. Resume only after the same user reaches the intended organization, receives a useful answer and reopens the conversation after refresh. A separate backend test does not complete that journey. |
 | A run finishes without the requested output | Inspect the output and downstream failure, then follow the relevant recovery procedure. |
 
-Supply the application URL, organization, task time, request reference and a redacted error to support. Keep credentials out of the handover. Use [Keep work usable and traceable](run-diagnostics.md) for investigation and the [Deployment Readiness and Handover Checklist](deployment-readiness.md) for the delivery record.
+Supply the application URL, organization, task time, request reference and a redacted error to support. Keep credentials out of the handover. Use [Diagnose a run](operations-and-troubleshooting.md) for investigation and the [Verify delivery](verification-and-recovery.md) for the delivery record.
 
 ## Integration reference: backend Service Account architecture
 
@@ -62,9 +62,9 @@ A **Service Account (SA)** is a non-human identity for a backend service. An **i
 
 Your backend retains the SA secret and access token, checks each user's permissions and associates each Run ID with the correct application user. NovaOS checks the calling account's access to its organization and installation. When several people share one SA through your application, your backend remains responsible for distinguishing their requests.
 ## 2\. Choose the calling identity
-**A person using NovaOS directly:** the person signs in through the configured login method and uses the products and Agent installations available to their organization membership and role. A user-owned installation is used through the supported user-authenticated route. See [Sign In and Choose Your Organization](sign-in-and-organization.md).
+**A person using NovaOS directly:** the person signs in through the configured login method and uses the products and Agent installations available to their organization membership and role. A user-owned installation is used through the supported user-authenticated route. See [Sign-in and caller identity](authentication.md).
 
-**Your application backend:** an authorized administrator provisions an SA and installs the required Agent for that account. The backend obtains an SA access token and calls that SA-owned installation. The frontend uses your application's own user session. See [Connect Your Application — Service Accounts](service-account-handover.md).
+**Your application backend:** an authorized administrator provisions an SA and installs the required Agent for that account. The backend obtains an SA access token and calls that SA-owned installation. The frontend uses your application's own user session.
 
 The installation must belong to the intended caller. Agent development and publication prepare the capability; account access and installation make it usable by that caller.
 ### Keep administrative and execution authority separate
@@ -89,7 +89,7 @@ authorization. Show running, waiting, failure, cancellation and completion as
 distinct states, and render returned text as text rather than unsanitized HTML.
 Use the application's session and CSRF protections for its routes.
 
-For the runnable example and exact API calls, follow [Connect Your Application — Service Accounts](service-account-handover.md). A result from a local SDK example does not establish that this application integration has been deployed.
+Ask the deployment owner for the supported token, installation and Agent-call contracts and a runnable backend example for your environment.
 ## 4\. Understand what data is used
 
 | Destination | Information used | Customer decision |
@@ -107,7 +107,7 @@ The Agent may use only some of these resources. Retrieval returns relevant passa
 *   **Builder and execution owner:** configure the approved Agent, confirm the actual caller's installation and grants, and prove a permitted business call plus a designated out-of-scope denial.
 *   **Business and delivery owners:** agree allowed data and actions, delivered versions, providers, processing locations, retention, operating limits and the support route.
 
-Continue with [Service Account setup and a runnable call](service-account-handover.md), [Developer logs and troubleshooting](run-diagnostics.md), or [Deployment Readiness and Handover Checklist](deployment-readiness.md).
+For a failed call, start with [run diagnostics](operations-and-troubleshooting.md). For handover, use [delivery verification](verification-and-recovery.md).
 
 ## Check user and organization isolation with owned fixtures
 

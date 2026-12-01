@@ -63,6 +63,6 @@ Start with the existing meeting-notes or greeting exercise to learn the mechanic
 ## What your deployment includes
 Use the delivery record to identify your assigned environment, platform release, Python SDK and CLI versions, available models and integrations, and supported sign-in route. Optional capabilities and operating limits must match that record.
 
-Continue to [Connect your application](application-integration.md) for application calls and resource boundaries. Use [Training and Handover](learning-and-delivery-handover.md) to prepare the people who will build, administer and use the solution.
+Continue to [Connect your application](application-integration.md) for application calls and resource boundaries. Use [Deliver and verify an Agent](journey-deliver-and-use.md) to prepare the people who will build, administer and use the solution.
 ## Related guide
-[Organization access and handover](account-access.md) explains role boundaries, access recovery and handover checks.
+For access problems, use [first access](journey-first-access.md) to check the account, organization and intended role.

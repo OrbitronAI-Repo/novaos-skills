@@ -60,7 +60,7 @@ A particular published Agent package; its approved catalog version can differ fr
 - Aliases: release, Agent version
 - Related: term.agent, term.manifest, term.installation
 - Distinguish from: term.installation, term.run
-- Read: [concepts.md](../references/concepts.md), [release-and-version-management.md](../references/release-and-version-management.md)
+- Read: [concepts.md](../references/concepts.md)
 
 ## Installation instance
 
@@ -100,7 +100,7 @@ A registered application identity used by a backend to call NovaOS with its own 
 - Aliases: SA, backend identity
 - Related: term.caller, term.installation, term.scope
 - Distinguish from: term.publisher, term.installation
-- Read: [authentication.md](../references/authentication.md), [service-account-handover.md](../references/service-account-handover.md)
+- Read: [authentication.md](../references/authentication.md)
 
 ## Token scope
 
@@ -110,7 +110,7 @@ A requested and issued access scope that must be considered alongside the caller
 - Aliases: scope, OAuth scope
 - Related: term.caller, term.service-account, term.tool, term.model
 - Distinguish from: term.service-account
-- Read: [authentication.md](../references/authentication.md), [service-account-handover.md](../references/service-account-handover.md)
+- Read: [authentication.md](../references/authentication.md)
 
 ## Platform run
 
@@ -140,7 +140,7 @@ A reference associated with an application request that can help correlate reque
 - Aliases: request ID, request reference
 - Related: term.run-id, term.idempotency-key
 - Distinguish from: term.run-id, term.instance-id
-- Read: [costs-limits-and-audit.md](../references/costs-limits-and-audit.md), [verification-and-recovery.md](../references/verification-and-recovery.md)
+- Read: [verification-and-recovery.md](../references/verification-and-recovery.md)
 
 ## Instance ID
 
@@ -230,7 +230,7 @@ The review process for a submitted Agent version before its release, distinct fr
 - Aliases: publication review
 - Related: term.release, term.approval
 - Distinguish from: term.approval
-- Read: [deployment-workflow.md](../references/deployment-workflow.md), [release-and-version-management.md](../references/release-and-version-management.md)
+- Read: [deployment-workflow.md](../references/deployment-workflow.md)
 
 ## OrbitronAI
 
@@ -290,7 +290,6 @@ A configured relationship to an external service, with its own owner, authentica
 - Aliases: shared connection, personal OAuth
 - Related: term.service-account, term.tool
 - Distinguish from: None
-- Read: [connection-and-credential-lifecycle.md](../references/connection-and-credential-lifecycle.md)
 
 ## Budget policy
 
@@ -300,7 +299,6 @@ A spending policy whose saved value, scope and observed enforcement must be chec
 - Aliases: spending cap, budget enforcement
 - Related: term.caller
 - Distinguish from: None
-- Read: [usage-budget-rate-triage.md](../references/usage-budget-rate-triage.md)
 
 ## Request rate limit
 
@@ -310,7 +308,6 @@ A limit on request traffic for a defined scope; throttling an accepted job statu
 - Aliases: throttling, 429
 - Related: term.caller
 - Distinguish from: None
-- Read: [usage-budget-rate-triage.md](../references/usage-budget-rate-triage.md)
 
 ## Provider credential
 
@@ -320,7 +317,7 @@ A protected credential used by an external model or service connection; it is no
 - Aliases: model credential, provider key
 - Related: term.model, term.service-account
 - Distinguish from: None
-- Read: [studio-knowledge-and-connections.md](../references/studio-knowledge-and-connections.md), [connection-and-credential-lifecycle.md](../references/connection-and-credential-lifecycle.md)
+- Read: [studio-knowledge-and-connections.md](../references/studio-knowledge-and-connections.md)
 
 ## Agent manifest
 

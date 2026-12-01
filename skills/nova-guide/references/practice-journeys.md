@@ -18,7 +18,7 @@ Choose an exercise that matches your role, configured resources and intended out
 
 **Sequence:** Organization setup, invitation, first sign-in, and sign-out/re-entry.
 
-**Guides:** Administrators prepare access with [Organization Onboarding](organization-onboarding.md); the new user follows [Sign In and Choose Your Organization](sign-in-and-organization.md).
+**Guide:** Ask the administrator for the assigned organization and sign-in route, then follow [first access](journey-first-access.md).
 
 ### 2\. Find your work in Org Console
 
@@ -26,7 +26,7 @@ Choose an exercise that matches your role, configured resources and intended out
 
 **Sequence:** Tenant, role-specific entry, selected module, and permitted result.
 
-**Guide:** [Existing manual guide](organization-console.md)
+**Guide:** [Identify the organization and page](environment-and-ui.md)
 
 ### 3\. Invite members and maintain roles
 
@@ -34,7 +34,7 @@ Choose an exercise that matches your role, configured resources and intended out
 
 **Sequence:** Actor/organization, blank form, authorized submission, recipient role read-back immediately after sending and before acceptance, acceptance, and actual recipient access. Compare direct assignment, Owner restrictions and cancellation/revocation behavior.
 
-**Guide:** [Existing manual guide](organization-console.md)
+**Guide:** [Identify the organization and page](environment-and-ui.md)
 
 ### 4\. Manage an organization Service Account
 
@@ -42,7 +42,7 @@ Choose an exercise that matches your role, configured resources and intended out
 
 **Sequence:** Organization administrator identity, create form, allowed machine role and creation limits, saved account, organization ownership check, then the actual Service Account installation/call in the related exercise.
 
-**Guide:** [Existing manual guide](service-account-handover.md)
+**Guide:** [Application callers and installations](application-integration.md)
 
 ### 5\. Run an installation owned by a Service Account
 
@@ -50,7 +50,7 @@ Choose an exercise that matches your role, configured resources and intended out
 
 **Sequence:** Caller identity, owned installation, request, and matching saved run.
 
-**Guide:** [Existing manual guide](service-account-handover.md)
+**Guide:** [Application callers and installations](application-integration.md)
 
 ### 6\. Maintain Publisher Profile
 
@@ -58,7 +58,7 @@ Choose an exercise that matches your role, configured resources and intended out
 
 **Sequence:** Confirm your organization and Owner/Tenant admin role → open Publisher Profile → edit a permitted public field → save → reopen and check the same value.
 
-**Guide:** [Organization Console](organization-console.md)
+**Guide:** [Identify the organization and page](environment-and-ui.md)
 
 ### 7\. Build and deliver an A2A Agent
 
@@ -98,7 +98,7 @@ Choose an exercise that matches your role, configured resources and intended out
 
 **Sequence:** Complete the supported sign-in → select the organization → check the available entry points → sign out → sign in again and confirm the same access.
 
-**Guide:** [Sign In and Choose Your Organization](sign-in-and-organization.md)
+**Guide:** [Sign-in and caller identity](authentication.md)
 
 ### 12\. Approve or reject a Studio MCP action
 
@@ -106,7 +106,7 @@ Choose an exercise that matches your role, configured resources and intended out
 
 **Sequence:** Pending action/arguments, decision, resume, and external effect or absence.
 
-**Guides:** Follow **Call an approved packaged tool from Studio** in [Prepare Models, Connectors and Connections](resource-administration.md) for the approval and resume steps. Use [Studio Modules](studio-modules.md) for the block reference.
+**Guides:** Use [review an action](approval-decision-and-continuation.md) for a pending decision and its outcome. Use [Studio modules](studio-modules.md) for the block reference.
 
 ### 13\. Recover work without duplicate effects
 
@@ -118,7 +118,7 @@ Choose an exercise that matches your role, configured resources and intended out
 
 ### 14\. Upload and process a Knowledge document
 
-**Goal:** Prepare the fictional library source.
+**Goal:** Obtain the fictional exercise document from the workspace owner.
 
 **Sequence:** Library, upload, processing result, and actual retrieved passage.
 
@@ -130,7 +130,7 @@ Choose an exercise that matches your role, configured resources and intended out
 
 **Sequence:** Selected resources, input, answer, and source comparison.
 
-**Guide:** [Existing manual guide](examples.md)
+**Guide:** [Use a prepared known-document exercise](journey-known-document.md)
 
 ### 16\. Choose a prepared Knowledge collection
 
@@ -154,7 +154,7 @@ Choose an exercise that matches your role, configured resources and intended out
 
 **Sequence:** Choose the prepared collection → ask a question with a known answer → inspect the passage → compare exact wording and source → try a question outside the document.
 
-**Guide:** [Grounded Library Answers](examples.md)
+**Guide:** [Use a prepared known-document exercise](journey-known-document.md)
 
 ### 19\. Discover a tool and verify its output
 
@@ -170,7 +170,7 @@ Choose an exercise that matches your role, configured resources and intended out
 
 **Sequence:** Organization administrator and Manage model-override entry, Model ID, Health/Status, saved setting, and allowed/denied real caller operation. Distinguish the Build model catalog.
 
-**Guide:** [Existing manual guide](organization-console.md)
+**Guide:** [Identify the organization and page](environment-and-ui.md)
 
 ### 21\. Review budgets, usage and cost
 
@@ -178,7 +178,7 @@ Choose an exercise that matches your role, configured resources and intended out
 
 **Sequence:** Authorized operator, organization/time range, saved override, task usage, and controlled enforcement behavior. Service Account creation limits and the budget override editor are separate checks.
 
-**Guide:** [Existing manual guide](costs-limits-and-audit.md)
+**Guide:** [Usage and budget checks](journey-reopen-result.md)
 
 ### 22\. Prepare an application caller
 
@@ -186,7 +186,7 @@ Choose an exercise that matches your role, configured resources and intended out
 
 **Sequence:** Confirm the Service Account and its installation → configure server-side credentials → submit a small request → inspect and retrieve the same result.
 
-**Guide:** [Connect Your Application](service-account-handover.md)
+**Guide:** [Application callers and installations](application-integration.md)
 
 ### 23\. Complete the supported user registration
 
@@ -194,7 +194,7 @@ Choose an exercise that matches your role, configured resources and intended out
 
 **Sequence:** Confirm the sign-in or registration method with the platform administrator → follow the supported invitation or registration route → complete first sign-in as the recipient → check actual access.
 
-**Guide:** [User Onboarding](user-onboarding.md)
+**Guide:** [First access](journey-first-access.md)
 
 ### 24\. Review a publication using its actual status
 
@@ -210,7 +210,7 @@ Choose an exercise that matches your role, configured resources and intended out
 
 **Sequence:** Authorized reviewer, organization/time, run, relevant event, and actual output or error. A pure organization administrator may need a platform reviewer to complete the audit handover.
 
-**Guide:** [Existing manual guide](run-diagnostics.md)
+**Guide:** [Diagnose a run](operations-and-troubleshooting.md)
 
 ### 26\. Read names, times and counts correctly
 
@@ -218,7 +218,7 @@ Choose an exercise that matches your role, configured resources and intended out
 
 **Sequence:** Current context, displayed value, source record, and refreshed comparison.
 
-**Guide:** [Existing manual guide](organization-console.md)
+**Guide:** [Identify the organization and page](environment-and-ui.md)
 
 ### 27\. Choose and validate the Agent interface
 
@@ -237,7 +237,7 @@ Choose an exercise that matches your role, configured resources and intended out
 **Guide:** [Models, Knowledge and Memory](knowledge-and-models.md)
 
 ## Continue
-[Complete user journeys](user-journeys.md) · [Training and Handover](learning-and-delivery-handover.md)
+[Complete user journeys](user-journeys.md) · [Deliver and verify an Agent](journey-deliver-and-use.md)
 
 ## Continue from practice to a complete Agent example
 
@@ -246,7 +246,7 @@ If you want one end-to-end learning path rather than an individual capability ex
 Choose the result you need:
 
 *   A clear rule decision: [Python request checking](examples.md).
-*   An answer supported by a document: [Python document answers](knowledge-and-models.md) or [the Studio worked example](examples.md).
+*   An answer supported by a document: [Python document answers](knowledge-and-models.md) or [a prepared Studio exercise](journey-known-document.md).
 *   A reviewed draft assembled from specialist checks: [Specialist coordination and requester review](agent-collaboration.md).
 *   A sourced report returned by a configured external team: [External research](agent-collaboration.md).
 
